@@ -34,7 +34,7 @@
 .bhd-omr__sym {
   display: inline-flex;
   align-items: center;
-  width: 1.4em;
+  width: 1.27em; /* CBO sign is about 1.49:1 */
   height: 0.85em;
   vertical-align: -0.05em;
   flex-shrink: 0;
