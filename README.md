@@ -98,3 +98,9 @@ Phase 2 (next): port projects on top of it. See the rollout table on the live si
 ## Source
 
 Pattern inventory lifted from Metronic v9.4.12 (KeenThemes, proprietary, licensed via Ali's purchase). BHD-Group adaptation: cyan primary (#009bc1), Arabic letter-spacing guard, logical-property RTL convention, BHD-specific layout sizes.
+
+## Bilingual OpenUI directory
+
+Use Node 22 or newer. Run `npm ci` and `npm run build:directory`. The build compiles a Directory statement from the public company records with the OpenUI parser, checks the round trip and HTTPS URLs, then ships only the browser control and its data. Keep scripts/portfolio.json in sync with bhd.om's _companies.py. Embed a real fallback link with data-bhd-directory and defer the compiled script after that link. For a strict same-origin policy, distribute a content-hashed copy with the host release.
+
+The [implementation prompt](docs/openui-rollout.md) covers the portfolio inventory, task flows, ERP constraints, tests and staged releases.

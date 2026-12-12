@@ -14,9 +14,12 @@
     "deploy": "npm run build:hub && npm run build:tokens && npm run build:twenty && bash deploy/deploy.sh",
     "check:licences": "node scripts/check-licences.mjs",
     "build:twenty": "python3 scripts/build_twenty_json.py",
-    "check:twenty": "python3 scripts/build_twenty_json.py --check"
+    "check:twenty": "python3 scripts/build_twenty_json.py --check",
+    "build:directory": "node scripts/build-directory.mjs"
   },
   "dependencies": {
+    "@openuidev/lang-core": "1.3.0",
+    "esbuild": "0.25.12",
     "uisfx": "0.4.0"
   }
 }
