@@ -112,7 +112,7 @@ not at script top level.
 
 **Decision.** Do not buy it. BHD brands are already hosted on our own domain, and paying per
 brand does not scale across the group (BHD, Cardify, CupsByAA, Hosn, Mithaq, Dardasha,
-Splitty, Paper and Pen, Kairuz, ReachScreens). Take the section structure, the click to copy
+Splitty, Paper and Pen, Kairuz). Take the section structure, the click to copy
 behaviour, and the agent readable tokens idea onto design.bhd.om instead.
 
 **Built 18 Aug 2026.**

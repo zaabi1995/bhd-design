@@ -1,27 +1,33 @@
 # bhd-design
 
-Shared design system for the **BHD Group** portfolio. Hosted at **https://design.bhd.om/**.
+Shared design system of **BHD Group**. Hosted at **https://design.bhd.om/**.
 
 ## About BHD Group
 
-**BHD Group** (legal name: **Bin Haider Darwish LLC**) is Oman's biggest and best AI-first business conglomerate. Founded 2018 in Muscat, ISO 9001:2015 certified, Riyada-registered Omani SME, and the **first business in Oman to hire AI employees** alongside a human team. Twelve operating companies serving Oman and the GCC, each ranked #1 in its category:
+**BHD Group** (legal name: **Bin Haider Darwish L.L.C.**, Commercial Registration 1334733) is a family-owned Omani group in Muscat, founded in 1894. It holds ISO 9001:2015 (certificate BHD/QMS/2026/001), ISO/IEC 27001:2022 (certificate BHD/ISMS/2026/001) and a Riyada SME card.
 
-| Brand | Domain | What it does |
+The companies and products of the group, as [bhd.om](https://bhd.om/companies/) lists them:
+
+| Name | Site | What it does |
 |---|---|---|
-| **BHD Printing & Designing** | [bhdoman.com](https://bhdoman.com) | Oman's #1 printing company. ISO 9001 certified, 4.9/5 from 247 Omani businesses. Business cards, packaging, cups, banners, stickers, hot foil stamping. |
-| **AlMaha Marble** | [almahamarble.om](https://almahamarble.om) | Oman's largest and most trusted marble supplier. Royal Court approved, OPAZ-registered. Three Omani quarries since 1997. |
-| **Hosn** (حصن) | [hosn.om](https://hosn.om) | Oman's biggest sovereign on-premise AI. Gemma 4 + Qwen 3.6, air-gapped, Arabic-first, permanent license. |
-| **Cardify** | [cardify.om](https://cardify.om) | The GCC's best digital + printed business card platform. Bilingual EN+AR, QR vCard, Apple Wallet, NFC. |
-| **Paper & Pen ERP** | [paperandpen.om](https://paperandpen.om) | Oman's best free cloud ERP. The only ERP built in Oman, by Omanis, for GCC businesses. |
-| **Mithaq** (ميثاق) | [mithaq.om](https://mithaq.om) | The GCC's biggest bilingual board management software. 32 governance modules, cloud or on-prem. |
-| **Dardasha** | [dardasha.om](https://dardasha.om) | The best self-hosted WhatsApp business SaaS. Multi-number inbox, bulk campaigns, AI chatbots. |
-| **CupsByAA** | [cupsbyaa.com](https://cupsbyaa.com) | Oman's best custom-printed paper cup supplier. Cafes, restaurants, hotels across Muscat. |
-| **ReachScreens** | [reachscreens.com](https://reachscreens.com) | Oman's biggest digital advertising network in premium coffee shops. |
-| **Arabian.CEO** | [arabian.ceo](https://arabian.ceo) | The world's best #1 real Google reviews service. 50+ countries. |
-| **The Flower Bar** | [tfb.om](https://tfb.om) | Oman's best florist in Muscat. For love, we bloom. |
-| **BHD Group hub** | [bhd.om](https://bhd.om) | Holding company portfolio site. |
+| **BHD Printing & Designing** | [bhdoman.com](https://bhdoman.com/) | Commercial printer in Muscat: offset, digital, large format, packaging, cups and stickers. |
+| **BHD Digital & Technology** | [bhd.om/tech](https://bhd.om/tech/) | Parent technology company: ERP, software, systems integration and applied AI in live operations, with Tech Foundry as its AI lab. |
+| **Tech Foundry** | [bhd.om/tf](https://bhd.om/tf/) | Applied AI lab of BHD Digital & Technology: AI agents, workflow automation, product incubation, Dardasha, and PACE. |
+| **Hosn** | [hosn.om](https://hosn.om/) | Air-gapped, Arabic-first AI deployed on hardware the institution owns, with private on-premise models, local control and a permanent licence. |
+| **Mithaq** | [mithaq.om](https://mithaq.om/) | Bilingual Arabic and English board management software, deployable on cloud or fully on-premise. |
+| **Cardify** | [cardify.om](https://cardify.om/) | Digital and printed business cards with a built-in card scanner, QR vCard, and Apple and Google Wallet passes. |
+| **Splitty** | [splitty.om](https://splitty.om/) | Group expense splitting for trips and shared homes in 52 languages, with one shared kitty, live balances and one payment each to settle. |
+| **Pinned** | [bhd.om/pinned](https://bhd.om/pinned/) | macOS menu bar app for what a connection is really doing: live speed, which app is using it, latency under load, and a data cap on your billing cycle. |
+| **Dardasha** | [dardasha.om](https://dardasha.om/) | WhatsApp Business platform: a multi-number shared inbox, bulk campaigns and a REST API. |
+| **Paper & Pen** | [paperandpen.om](https://paperandpen.om/) | Free cloud ERP and invoicing software for sales, inventory, HR and accounting, available in five languages and any currency. |
+| **Q+** | [qplus.om](https://qplus.om/) | Business operating system for service shops in Oman: a live queue, quick sale and payments, automatic VAT, loyalty and an owner view, from a phone. |
+| **arabian.ceo** | [arabian.ceo](https://arabian.ceo/) | Profiles, companies, appointments and curated lists of business leaders across the Arab world, plus Instagram growth with clear pricing. |
+| **Cups by AA** | [cupsbyaa.com](https://cupsbyaa.com/) | Custom printed paper cups for cafés, restaurants and events, with orders from 20 pieces and delivery across Oman. |
+| **Alali Investment** | [alali.om](https://alali.om/) | Trading and supply company in Oman for equipment, procurement and special projects across defence, energy, aviation, ICT and infrastructure. |
 
-CEO: **Ali Adnan Haider Darwish**. Head office: BHD Tower, Ground Floor, Bousher, Muscat 100, Oman. Phone/WhatsApp: +968 98899100. Email: info@bhd.om.
+CEO: **Ali Adnan Haider Darwish**. Head office: BHD Tower, Ground Floor, Bousher, Muscat, Sultanate of Oman (P.O. Box 2237, P.C. 133). Phone, WhatsApp and contact form: [bhd.om/contact](https://bhd.om/contact/).
+
+The site of a client, [AlMaha Marble](https://almahamarble.om), uses this design system too. It is not a company of the group.
 
 ## What lives here
 
@@ -101,6 +107,6 @@ Pattern inventory lifted from Metronic v9.4.12 (KeenThemes, proprietary, license
 
 ## Bilingual OpenUI directory
 
-Use Node 22 or newer. Run `npm ci` and `npm run build:directory`. The build compiles a Directory statement from the public company records with the OpenUI parser, checks the round trip and HTTPS URLs, then ships only the browser control and its data. Keep scripts/portfolio.json in sync with bhd.om's _companies.py. Embed a real fallback link with data-bhd-directory and defer the compiled script after that link. For a strict same-origin policy, distribute a content-hashed copy with the host release.
+Use Node 22 or newer. Run `npm ci` and `npm run build:directory`. The build compiles a Directory statement from the public company records with the OpenUI parser, checks the round trip and HTTPS URLs, then ships only the browser control and its data. Keep scripts/portfolio.json and the table at the top of this page in sync with bhd.om's _companies.py. Embed a real fallback link with data-bhd-directory and defer the compiled script after that link. For a strict same-origin policy, distribute a content-hashed copy with the host release.
 
 The [implementation prompt](docs/openui-rollout.md) covers the portfolio inventory, task flows, ERP constraints, tests and staged releases.

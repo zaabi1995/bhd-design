@@ -4,7 +4,7 @@ Act as the product designer, accessibility specialist and release engineer for B
 
 ## 1. Establish coverage
 
-Start with bhd.om's _companies.py, its English and Arabic sitemaps, the ERP tenant and router configuration, and the live domain inventory. Include the group, printing, BHD Digital, Tech Foundry, Hosn, Mithaq, Cardify, Splitty, Pinned, Dardasha, Reach Screens, Paper and Pen, Q+, Arabian CEO, CupsByAA and Alali. Discover active storefronts, booking, locations, account portals and authenticated subdomains. Reconcile redirects, DNS failures and source drift. Exclude client sites, archived snapshots, internal infrastructure and unrelated tenants. Confirm each site's production branch and delivery mechanism. Never replace local work.
+Start with bhd.om's _companies.py, its English and Arabic sitemaps, the ERP tenant and router configuration, and the live domain inventory. Include the group, printing, BHD Digital, Tech Foundry, Hosn, Mithaq, Cardify, Splitty, Pinned, Dardasha, Paper and Pen, Q+, Arabian CEO, CupsByAA and Alali. Discover active storefronts, booking, locations, account portals and authenticated subdomains. Reconcile redirects, DNS failures and source drift. Exclude client sites, archived snapshots, internal infrastructure and unrelated tenants. Confirm each site's production branch and delivery mechanism. Never replace local work.
 
 ## 2. Design from tasks
 
