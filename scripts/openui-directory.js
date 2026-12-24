@@ -60,7 +60,7 @@ function mount(trigger) {
   const input = get('input');
   const nav = get('nav');
   dialog.dir = ar ? 'rtl' : 'ltr';
-  get('h2').textContent = translate('Explore BHD Group','استكشف مجموعة BHD');
+  get('h2').textContent = translate('Explore BHD Group','استكشف مجموعة بن حيدر درويش');
   get('button').setAttribute('aria-label',translate('Close','إغلاق'));
   get('button').onclick = () => dialog.close();
   input.placeholder = translate('Search by company or service','ابحث باسم الشركة أو الخدمة');
