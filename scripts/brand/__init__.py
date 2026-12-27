@@ -22,8 +22,6 @@ NAMES = {
 def load(name):
     d = json.loads((Path(__file__).parent / (name + ".json")).read_text(encoding="utf-8"))
     role = {k: v["$value"] for k, v in d["color"].items()}
-    if name == "bhd-printing":
-        role["ink-soft"] = "#55565b"  # the papers of the print shop use this grey; the Kit web file still says #727375
     return {
         "name": NAMES[name],
         "logo": "bhd-group" if name == "bhd" else name,  # src/logos/<logo>-logo-on-light.svg and -white.svg

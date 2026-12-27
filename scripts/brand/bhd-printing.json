@@ -35,7 +35,7 @@
     },
     "ink-soft": {
       "$type": "color",
-      "$value": "#727375",
+      "$value": "#55565b",
       "$description": "second text, dates, captions"
     },
     "line": {
