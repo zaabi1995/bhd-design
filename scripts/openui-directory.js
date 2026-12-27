@@ -9,12 +9,12 @@ function mount(trigger) {
   shadow.innerHTML = `<style>
     :host{font-size:16px;letter-spacing:normal;text-transform:none}
     *{box-sizing:border-box}
-    dialog{--ink:#102939;--soft:#506477;--line:#e5ebee;--wash:#eef6f8;--accent:#006b80;--paper:#fff;
+    dialog{--ink:#0f172a;--soft:#6a6f7b;--wash:#f5efe3;--accent:#0a7d99;--paper:#fff;
       color-scheme:light;background:var(--paper);color:var(--ink);border:0;border-radius:24px;
       padding:0;width:min(calc(100vw - 24px),560px);height:min(82vh,690px);max-height:85dvh;
-      font:inherit;line-height:1.45;box-shadow:0 22px 88px #07152944;text-align:start}
+      font:inherit;line-height:1.45;box-shadow:0 22px 88px #0b2a3644;text-align:start}
     dialog[open]{display:flex;flex-direction:column}
-    dialog::backdrop{background:#0a20395c;backdrop-filter:blur(6px)}
+    dialog::backdrop{background:#0b2a365c;backdrop-filter:blur(6px)}
     header,label,a{display:flex;align-items:center;gap:12px}
     header{padding:16px 18px 12px 22px;justify-content:space-between}
     h2{font-size:20px;margin:0;line-height:1.5;font-weight:700}
@@ -24,14 +24,16 @@ function mount(trigger) {
     svg{width:20px;height:20px;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;fill:none;flex:none}
     label{margin:0 20px;padding:0 14px;border-radius:14px;background:var(--wash);color:var(--accent)}
     input{font-size:16px;min-width:0;flex:1;height:50px;outline:none;color:var(--ink)}
-    input::placeholder{color:var(--soft);opacity:1}
+    input::placeholder{color:var(--ink);opacity:.7}
     output{padding:16px 22px 8px;font-size:13px;color:var(--soft);font-weight:600}
     nav{overflow-y:auto;overscroll-behavior:contain;padding:0 8px 12px;scrollbar-width:thin}
     a{padding:13px 12px;text-decoration:none;color:inherit;border-radius:14px;line-height:1.5}
-    a:hover,button:hover,a:focus-visible{background:var(--wash);color:var(--accent)}
-    i{border-radius:14px;color:var(--accent);background:#e1f3f6;color:#076778}
-    a:nth-child(3n+2) i{color:#5c4db1;background:#efecff}
-    a:nth-child(3n) i{color:#945806;background:#fcf0db}
+    a:hover,a:focus-visible{background:var(--wash)}
+    a:hover small,a:focus-visible small{color:inherit}
+    button:hover{color:var(--accent)}
+    i{border-radius:14px;color:#0f172a;background:#009bc1}
+    a:nth-child(3n+2) i{color:#fff;background:#824598}
+    a:nth-child(3n) i{background:#ffbb00}
     a>svg{margin-inline-start:auto;color:var(--soft);width:16px}
     [dir=rtl] a>svg{transform:scaleX(-1)}
     a:focus-visible,label:focus-within,button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
@@ -40,7 +42,7 @@ function mount(trigger) {
     small{font-size:14px;margin-top:2px;color:var(--soft)}
     @media(max-width:480px){header{padding:12px 16px}h2{font-size:18px}label{margin:0 16px}a{padding:12px 8px;gap:10px}}
     @media(prefers-color-scheme:dark){
-      dialog{color-scheme:dark;--ink:#f1f7fa;--soft:#bdcdd7;--wash:#1d3648;--accent:#81deec;--paper:#102332}
+      dialog{color-scheme:dark;--ink:#fff;--soft:#bbc3c7;--wash:#1f3b46;--accent:#009bc1;--paper:#0b2a36}
     }
     @media(forced-colors:active){label{border:1px solid}}
   </style><dialog aria-labelledby="title"><header><h2 id="title"></h2><button type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></header>

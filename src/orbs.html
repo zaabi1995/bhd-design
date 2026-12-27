@@ -6,29 +6,29 @@
 <title>Wait states · BHD Design</title>
 <meta name="description" content="Nine named wait states for model-driven work. Say what the wait is instead of showing a generic spinner.">
 <link rel="canonical" href="https://design.bhd.om/orbs.html">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
 <link rel="stylesheet" href="/tokens.css">
+<link rel="stylesheet" href="/themes/bhd.css">
 <link rel="stylesheet" href="/orb.css">
-<link rel="stylesheet" href="https://fonts.bhd.om/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.bhd.om/css2?family=Plus+Jakarta+Sans:wght@400;600;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap">
 <script src="/dark-mode.js"></script>
 <style>
   *, *::before, *::after { box-sizing: border-box; }
   body { margin: 0; background: var(--background); color: var(--foreground);
-    font-family: "IBM Plex Sans Arabic", ui-sans-serif, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+    font-family: var(--font-text); -webkit-font-smoothing: antialiased; }
   .wrap { max-width: 980px; margin: 0 auto; padding: 0 1.25rem; }
   header.site { border-bottom: 1px solid var(--border); }
   header.site .wrap { display: flex; align-items: center; justify-content: space-between; height: var(--header-height); gap: 1rem; }
-  .brand { display: inline-flex; align-items: center; gap: .5rem; font-weight: 600; font-size: .95rem; }
-  .brand .dot { inline-size: 10px; block-size: 10px; border-radius: 50%; background: var(--primary); }
+  @media (max-width: 640px) { header.site .wrap { height: auto; flex-wrap: wrap; padding-block: .75rem .25rem; gap: .75rem 1rem; } }
   nav { display: flex; gap: .25rem; align-items: center; }
   nav a, .ghost-btn { font: inherit; font-size: .825rem; color: var(--muted-foreground); text-decoration: none;
     padding: .4rem .6rem; border-radius: var(--radius-md); border: 1px solid transparent; background: none; cursor: pointer; }
   nav a:hover, .ghost-btn:hover { color: var(--foreground); background: var(--muted); }
   .ghost-btn { border-color: var(--border); color: var(--foreground); }
   section { padding: 2.75rem 0; border-bottom: 1px solid var(--border); }
-  h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.05; margin: .4rem 0 1rem; letter-spacing: -.02em; }
-  h2 { font-size: 1.2rem; margin: 0 0 .6rem; }
-  .eyebrow { font-size: .72rem; letter-spacing: .09em; text-transform: uppercase; color: var(--primary); font-weight: 600; }
+  h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.1; margin: .4rem 0 1rem; font-weight: 600; letter-spacing: -.015em; }
+  h2 { font-size: 1.2rem; font-weight: 600; margin: 0 0 .6rem; }
+  .eyebrow { font-size: .875rem; color: var(--primary); font-weight: 600; }
   .lead { color: var(--muted-foreground); max-width: 68ch; }
   code, .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .82em; }
   a { color: var(--primary); }
@@ -57,7 +57,7 @@
   .grid9 { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: .75rem; }
   .grid9 .card { display: grid; place-items: center; gap: .5rem; padding: 1.1rem .75rem; }
   .grid9 .name { font-size: .8rem; font-weight: 500; }
-  .grid9 .use { font-size: .72rem; color: var(--muted-foreground); text-align: center; }
+  .grid9 .use { font-size: .75rem; color: var(--muted-foreground); text-align: center; }
   footer { padding: 2rem 0 4rem; color: var(--muted-foreground); font-size: .82rem; }
 </style>
 </head>
@@ -65,7 +65,7 @@
 
 <header class="site">
   <div class="wrap">
-    <span class="brand"><span class="dot"></span> Wait states</span>
+    <a class="bhd-logo" href="/" aria-label="BHD Group, design.bhd.om"></a>
     <nav>
       <a href="/">Design system</a>
       <a href="/brand.html">Brand</a>

@@ -6,26 +6,28 @@
 <title>UI Elements · design.bhd.om</title>
 <meta name="description" content="Vendor-neutral element layer: switches, checkboxes, loaders, progress, badges, chips, tooltips, segmented controls. Pure CSS, no JavaScript, brand-agnostic and RTL-safe.">
 <meta name="robots" content="index,follow">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
 <link rel="stylesheet" href="/tokens.css">
+<link rel="stylesheet" href="/themes/bhd.css">
 <link rel="stylesheet" href="/rtl.css">
 <link rel="stylesheet" href="/elements.css">
-<link rel="stylesheet" href="https://fonts.bhd.om/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.bhd.om/css2?family=Plus+Jakarta+Sans:wght@400;600;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap">
 <style>
-  body { margin: 0; background: var(--background); color: var(--foreground); font-family: "IBM Plex Sans Arabic", ui-sans-serif, system-ui, sans-serif; }
+  body { margin: 0; background: var(--background); color: var(--foreground); font-family: var(--font-text); }
   .wrap { max-inline-size: 62rem; margin-inline: auto; padding-inline: 1.25rem; padding-block: 2.5rem 4rem; }
-  h1 { font-size: 1.6rem; margin: 0 0 .35rem; letter-spacing: 0; }
+  h1 { font-size: 1.6rem; font-weight: 600; margin: 0 0 .35rem; letter-spacing: -.015em; }
+  .bhd-logo { margin-block-end: 2rem; }
   .lede { color: var(--muted-foreground); margin: 0 0 1.25rem; font-size: .95rem; line-height: 1.6; }
   .bar { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-block-end: 2rem; }
   .bar a { font-size: .8rem; color: var(--muted-foreground); text-decoration: none; padding: .3rem .55rem; border-radius: .4rem; }
   .bar a:hover { background: var(--muted); color: var(--foreground); }
   section { margin-block-start: 2.25rem; }
-  h2 { font-size: .8rem; text-transform: uppercase; letter-spacing: 0; color: var(--muted-foreground); font-weight: 600; margin: 0 0 .9rem; padding-block-end: .5rem; border-block-end: 1px solid var(--border); }
+  h2 { font-size: .875rem; color: var(--muted-foreground); font-weight: 600; margin: 0 0 .9rem; padding-block-end: .5rem; border-block-end: 1px solid var(--border); }
   .row { display: flex; flex-wrap: wrap; gap: 1.1rem; align-items: center; }
   .cardbox { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); }
   .demo { border: 1px solid var(--border); border-radius: var(--radius); padding: 1.1rem; background: var(--card, var(--background)); }
-  .demo .lbl { font-size: .7rem; color: var(--muted-foreground); margin-block-start: .8rem; display: block; font-family: ui-monospace, monospace; }
-  code { font-size: .78rem; background: var(--muted); padding: .1rem .3rem; border-radius: .25rem; }
+  .demo .lbl { font-size: .75rem; color: var(--muted-foreground); margin-block-start: .8rem; display: block; font-family: ui-monospace, monospace; }
+  code { font-size: .78rem; background: var(--muted); color: var(--foreground); padding: .1rem .3rem; border-radius: .25rem; }
   .switchline { display: inline-flex; align-items: center; gap: .6rem; font-size: .9rem; }
   .mt { margin-block-start: 1rem; }
 </style>
@@ -33,11 +35,12 @@
 <body>
 <div class="wrap">
 
+  <a class="bhd-logo" href="/" aria-label="BHD Group, design.bhd.om"></a>
   <h1>UI Elements</h1>
   <p class="lede">
-    The layer that reaches every BHD site. Pure CSS, no JavaScript, no build step, and no React —
+    The layer that reaches every BHD site. Pure CSS, no JavaScript, no build step, and no React,
     so the PHP, Laravel, WordPress and static sites get the same controls as the React products.
-    Every element reads our semantic tokens, so <code>data-brand</code> reskins all twelve brands,
+    Every element reads our semantic tokens, so <code>data-brand</code> reskins them for each brand,
     and every one is RTL-safe by construction.
   </p>
   <div class="bar">
@@ -152,7 +155,7 @@
   </section>
 
   <section>
-    <h2>RTL check — the same markup, dir="rtl"</h2>
+    <h2>RTL check: the same markup, dir="rtl"</h2>
     <div class="cardbox" dir="rtl" lang="ar">
       <div class="demo">
         <div class="row">

@@ -16,7 +16,7 @@
  * CanvasText) and currentColor, so it stays visible and neutral. But neutral is
  * not branded, and this file is how you get branded with one line.
  *
- * THE DEFAULTS BELOW ARE THE BHD PALETTE. If you are not a BHD-branded surface,
+ * THE DEFAULTS BELOW ARE THE COLOURS OF BHD GROUP. If you are not a BHD-branded surface,
  * override --primary (and its foreground) in your own <style> AFTER this link:
  *
  *   <style>
@@ -29,18 +29,18 @@
 
 :root {
   /* Brand ------------------------------------------------------------- */
-  --primary: #009bc1;              /* BHD cyan */
+  --primary: #0a7d99;              /* BHD Group: links and buttons */
   --primary-foreground: #ffffff;
 
   /* Surfaces ---------------------------------------------------------- */
   --background: #ffffff;
-  --foreground: #0f1a20;
+  --foreground: #0f172a;
   --card: #ffffff;
 
   /* Lines and muted text ---------------------------------------------- */
-  --border: #e5e7eb;
-  --muted: #f5f5f5;
-  --muted-foreground: #5f6874;
+  --border: #d9dadd;
+  --muted: #f5efe3;
+  --muted-foreground: #6a6f7b;
 
   /* Status ------------------------------------------------------------ */
   --success: #16a34a;
@@ -49,7 +49,7 @@
 
   /* Shape and focus --------------------------------------------------- */
   --radius: 0.625rem;
-  --ring: #009bc1;
+  --ring: #0a7d99;
   --shadow-pop: 0 10px 30px -12px rgb(0 0 0 / 0.28);
 }
 
@@ -57,10 +57,13 @@
  * dark-mode.js both put `class="dark"` on <html>. Sites without either keep the
  * light values, which is the safe default. */
 .dark {
-  --background: #0b1216;
-  --foreground: #f3f4f6;
-  --card: #111a20;
-  --border: rgb(255 255 255 / 0.14);
-  --muted: rgb(255 255 255 / 0.08);
-  --muted-foreground: rgb(243 244 246 / 0.72);
+  --primary: #009bc1;
+  --primary-foreground: #0f172a;
+  --background: #0b2a36;
+  --foreground: #ffffff;
+  --card: #0b2a36;
+  --border: #415962;
+  --muted: #1f3b46;
+  --muted-foreground: #bbc3c7;
+  --ring: #009bc1;
 }

@@ -1,0 +1,209 @@
+{
+  "$description": "BHD Printing & Designing. Colours and typefaces for the website and the app.",
+  "brand": {
+    "cyan": {
+      "$type": "color",
+      "$value": "#0099c8"
+    },
+    "magenta": {
+      "$type": "color",
+      "$value": "#d0106f"
+    },
+    "yellow": {
+      "$type": "color",
+      "$value": "#ffd400"
+    },
+    "black": {
+      "$type": "color",
+      "$value": "#1c1d21"
+    },
+    "white": {
+      "$type": "color",
+      "$value": "#ffffff"
+    }
+  },
+  "color": {
+    "page": {
+      "$type": "color",
+      "$value": "#ffffff",
+      "$description": "the background of a page"
+    },
+    "ink": {
+      "$type": "color",
+      "$value": "#1c1d21",
+      "$description": "text and headlines"
+    },
+    "ink-soft": {
+      "$type": "color",
+      "$value": "#727375",
+      "$description": "second text, dates, captions"
+    },
+    "line": {
+      "$type": "color",
+      "$value": "#dbdbdb",
+      "$description": "thin lines"
+    },
+    "quiet": {
+      "$type": "color",
+      "$value": "#e6f5fa",
+      "$description": "a quiet panel or a form field"
+    },
+    "main": {
+      "$type": "color",
+      "$value": "#0099c8",
+      "$description": "the main colour"
+    },
+    "link": {
+      "$type": "color",
+      "$value": "#007ea4",
+      "$description": "links on the page"
+    },
+    "link-visited": {
+      "$type": "color",
+      "$value": "#0d5269",
+      "$description": "links already opened"
+    },
+    "button": {
+      "$type": "color",
+      "$value": "#0099c8",
+      "$description": "the background of a button"
+    },
+    "button-text": {
+      "$type": "color",
+      "$value": "#1c1d21",
+      "$description": "the words on a button"
+    },
+    "wall": {
+      "$type": "color",
+      "$value": "#0099c8",
+      "$description": "the full colour behind a headline or a picture"
+    },
+    "wall-head": {
+      "$type": "color",
+      "$value": "#ffffff",
+      "$description": "a headline on that colour"
+    },
+    "wall-text": {
+      "$type": "color",
+      "$value": "#1c1d21",
+      "$description": "small text on that colour"
+    }
+  },
+  "font": {
+    "en": {
+      "head": {
+        "$type": "fontFamily",
+        "$value": [
+          "Hagrid Arabic"
+        ]
+      },
+      "text": {
+        "$type": "fontFamily",
+        "$value": [
+          "CodecPro"
+        ]
+      },
+      "weight-head": {
+        "$type": "fontWeight",
+        "$value": 800
+      },
+      "weight-text": {
+        "$type": "fontWeight",
+        "$value": 400
+      },
+      "weight-strong": {
+        "$type": "fontWeight",
+        "$value": 700
+      },
+      "lines-head": {
+        "$type": "number",
+        "$value": 1.1
+      },
+      "lines-text": {
+        "$type": "number",
+        "$value": 1.5
+      }
+    },
+    "ar": {
+      "head": {
+        "$type": "fontFamily",
+        "$value": [
+          "Hagrid Arabic"
+        ]
+      },
+      "text": {
+        "$type": "fontFamily",
+        "$value": [
+          "Hagrid Text Arabic"
+        ]
+      },
+      "weight-head": {
+        "$type": "fontWeight",
+        "$value": 800
+      },
+      "weight-text": {
+        "$type": "fontWeight",
+        "$value": 500
+      },
+      "weight-strong": {
+        "$type": "fontWeight",
+        "$value": 700
+      },
+      "lines-head": {
+        "$type": "number",
+        "$value": 1.36
+      },
+      "lines-text": {
+        "$type": "number",
+        "$value": 1.75
+      }
+    }
+  },
+  "contrast": {
+    "$description": "Pairs that pass. text: 4.5 to 1 or more. large: 3 to 1 or more, for large text and icons.",
+    "$extensions": {
+      "text": [
+        [
+          "Black",
+          "White",
+          16.8
+        ],
+        [
+          "Yellow",
+          "Black",
+          11.7
+        ],
+        [
+          "Magenta",
+          "White",
+          5.2
+        ],
+        [
+          "Cyan",
+          "Black",
+          5.1
+        ]
+      ],
+      "large": [
+        [
+          "Magenta",
+          "Yellow",
+          3.6
+        ],
+        [
+          "Cyan",
+          "White",
+          3.2
+        ],
+        [
+          "Magenta",
+          "Black",
+          3.1
+        ]
+      ]
+    }
+  },
+  "fonts-link": {
+    "$description": "https://fonts.bhd.om/css2?family=Hagrid+Arabic:wght@800&family=CodecPro:wght@400;700&family=Hagrid+Text+Arabic:wght@500;700&display=swap"
+  }
+}

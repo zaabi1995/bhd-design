@@ -7,7 +7,7 @@
   <meta name="description" content="15 WhatsApp team pictures built on the official BHD Printing &amp; Designing mark. 1080 x 1080 PNG, checked at 40, 64 and 128 pixels through a circular crop.">
   <meta name="theme-color" content="#009bc1">
   <link rel="canonical" href="https://design.bhd.om/dp">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="BHD Display Pictures">
@@ -20,7 +20,8 @@
   <meta name="twitter:image" content="https://design.bhd.om/dp/web/06-reverse-lg.webp">
 
   <link rel="stylesheet" href="/tokens.css">
-  <link rel="stylesheet" href="https://fonts.bhd.om/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/themes/bhd.css">
+  <link rel="stylesheet" href="https://fonts.bhd.om/css2?family=Plus+Jakarta+Sans:wght@400;600;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap">
   <link rel="stylesheet" href="/fa/v7.2.0/css/fontawesome.min.css">
   <link rel="stylesheet" href="/fa/v7.2.0/css/light.min.css">
   <script src="/dark-mode.js"></script>
@@ -29,7 +30,7 @@
   *, *::before, *::after { box-sizing: border-box; }
   body {
     margin: 0;
-    font-family: 'IBM Plex Sans Arabic', ui-sans-serif, system-ui, -apple-system, sans-serif;
+    font-family: var(--font-text);
     background: var(--background);
     color: var(--foreground);
     -webkit-font-smoothing: antialiased;
@@ -57,12 +58,6 @@
     max-width: 1120px; margin: 0 auto; padding: .9rem 1.25rem;
     display: flex; align-items: center; gap: 1rem;
   }
-  .home {
-    font-size: .85rem; color: var(--muted-foreground); text-decoration: none;
-    display: inline-flex; align-items: center; gap: .45rem;
-    min-height: 2.2rem; padding: .25rem .1rem;
-  }
-  .home:hover { color: var(--foreground); }
   .bar .spacer { margin-inline-start: auto; }
   .theme {
     background: transparent; border: 1px solid var(--border); color: var(--foreground);
@@ -71,7 +66,7 @@
   }
   .theme:hover { background: var(--muted); }
 
-  h1 { font-size: clamp(1.6rem, 1.1rem + 2.2vw, 2.4rem); margin: 0 0 .45rem; letter-spacing: -0.02em; }
+  h1 { font-size: clamp(1.6rem, 1.1rem + 2.2vw, 2.4rem); margin: 0 0 .45rem; font-weight: 600; letter-spacing: -0.015em; }
   .lede { color: var(--muted-foreground); max-width: 62ch; margin: 0 0 1.25rem; }
   .lede strong { color: var(--foreground); font-weight: 600; }
 
@@ -84,29 +79,8 @@
     cursor: pointer; text-decoration: none; transition: background .15s, border-color .15s;
   }
   .btn:hover { background: var(--muted); text-decoration: none; }
-  /* White on --primary (#009bc1) is 3.25:1, under the 4.5:1 AA needs for text
-     this size. --color-bhd-700 is already in the shared ramp and gives 5.7:1,
-     so the fix stays on this page instead of altering the tokens every BHD
-     site loads. */
-  .btn-primary {
-    background: var(--color-bhd-700); color: #fff; border-color: transparent;
-  }
-  .btn-primary:hover { background: var(--color-bhd-800); }
-  .dark .btn-primary { background: var(--color-bhd-400); color: #04222c; }
-  .dark .btn-primary:hover { background: var(--color-bhd-300); }
-
-  /* In dark mode the shared --muted-foreground (zinc-500) lands at 4.12:1 on
-     zinc-950, just under AA for body text. Lift it here; the token itself is
-     left alone because eleven other surfaces read it. */
-  .dark .lede,
-  .dark .meta p,
-  .dark footer,
-  .dark .home,
-  .dark .caps,
-  .dark .sizes figcaption,
-  .dark .dlg-body p,
-  .dark .dlg-body .num,
-  .dark .facts { color: var(--color-zinc-400); }
+  .btn-primary { background: var(--primary); color: var(--primary-foreground); border-color: transparent; }
+  .btn-primary:hover { background: var(--color-link-visited); }
   .btn i { font-size: .95em; }
 
   /* ---- grid ---- */
@@ -136,7 +110,7 @@
     width: 42px; height: 42px; flex: none; border-radius: 50%;
     background: var(--muted); box-shadow: 0 1px 5px rgb(0 0 0 / .18);
   }
-  .meta h2 { font-size: .95rem; margin: 0; font-weight: 600; letter-spacing: -0.01em; }
+  .meta h2 { font-size: .95rem; margin: 0; font-weight: 600; }
   .meta p { margin: 0; font-size: .8rem; color: var(--muted-foreground); flex: 1; }
   .row { display: flex; gap: .4rem; }
   .row .btn { flex: 1; justify-content: center; padding: .48rem .6rem; font-size: .82rem; }
@@ -159,20 +133,19 @@
   .dlg-art .sq { width: 58%; height: auto; aspect-ratio: 1; border-radius: var(--radius-md); }
   .dlg-art .ci { width: 42%; height: auto; aspect-ratio: 1; border-radius: 50%;
                  box-shadow: 0 3px 14px rgb(0 0 0 / .22); }
-  .caps { display: flex; gap: .4rem; width: 100%; font-size: .68rem;
-          color: var(--muted-foreground); }
+  .caps { display: flex; gap: .4rem; width: 100%; font-size: .75rem;
+          color: var(--foreground); }
   .caps span { flex: 1; text-align: center; }
 
   .sizes { display: flex; align-items: flex-end; gap: 1.1rem; }
   .sizes figure { margin: 0; text-align: center; }
   .sizes img { border-radius: 50%; display: block; margin: 0 auto .3rem; }
-  .sizes figcaption { font-size: .68rem; color: var(--muted-foreground); }
+  .sizes figcaption { font-size: .75rem; color: var(--foreground); }
 
   .dlg-body { padding: 1.5rem 1.5rem 1.4rem; display: flex; flex-direction: column;
               gap: .85rem; overflow-y: auto; }
-  .dlg-body h2 { margin: 0; font-size: 1.35rem; letter-spacing: -0.02em; }
-  .dlg-body .num { font-size: .72rem; letter-spacing: .1em; text-transform: uppercase;
-                   color: var(--muted-foreground); }
+  .dlg-body h2 { margin: 0; font-size: 1.35rem; font-weight: 600; letter-spacing: -0.015em; }
+  .dlg-body .num { font-size: .75rem; color: var(--muted-foreground); }
   .dlg-body p { margin: 0; color: var(--muted-foreground); font-size: .9rem; }
   .facts { margin: .2rem 0 0; padding: 0; list-style: none; font-size: .8rem;
            color: var(--muted-foreground); display: flex; flex-direction: column; gap: .3rem; }
@@ -190,7 +163,7 @@
 
   footer { margin-top: 3rem; padding-top: 1.4rem; border-top: 1px solid var(--border);
            font-size: .8rem; color: var(--muted-foreground); }
-  footer a { color: var(--primary); }
+  .lede a, footer a { color: var(--primary); }
 
   @media (max-width: 760px) {
     .dlg { grid-template-columns: 1fr; }
@@ -198,6 +171,7 @@
     .dlg-body { padding: 1.1rem 1.15rem 1.3rem; }
     .grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: .8rem; }
     .actions .btn { flex: 1; justify-content: center; }
+    .row .btn { gap: .3rem; padding: .48rem .3rem; }
   }
   @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 </style>
@@ -207,7 +181,7 @@
 
 <header>
   <div class="bar">
-    <a class="home" href="/"><i class="fa-light fa-arrow-left" aria-hidden="true"></i> BHD Design</a>
+    <a class="bhd-logo" href="/" aria-label="BHD Group, design.bhd.om"></a>
     <span class="spacer"></span>
     <button class="theme" id="theme" type="button" aria-label="Toggle dark mode">
       <i class="fa-light fa-circle-half-stroke" aria-hidden="true"></i>

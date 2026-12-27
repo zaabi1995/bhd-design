@@ -1,0 +1,264 @@
+{
+  "$description": "BHD Group. Colours and typefaces for the website and the app.",
+  "brand": {
+    "cyan": {
+      "$type": "color",
+      "$value": "#009bc1",
+      "$description": "the main colour"
+    },
+    "purple": {
+      "$type": "color",
+      "$value": "#824598",
+      "$description": "the second colour"
+    },
+    "yellow": {
+      "$type": "color",
+      "$value": "#ffbb00",
+      "$description": "small parts and full walls"
+    },
+    "teal": {
+      "$type": "color",
+      "$value": "#45c0ba",
+      "$description": "small parts"
+    },
+    "ink": {
+      "$type": "color",
+      "$value": "#0f172a",
+      "$description": "text"
+    },
+    "harbour-blue": {
+      "$type": "color",
+      "$value": "#0b2a36",
+      "$description": "dark walls"
+    },
+    "paper": {
+      "$type": "color",
+      "$value": "#f5efe3",
+      "$description": "light walls"
+    },
+    "white": {
+      "$type": "color",
+      "$value": "#ffffff",
+      "$description": "letters and forms"
+    }
+  },
+  "color": {
+    "page": {
+      "$type": "color",
+      "$value": "#ffffff",
+      "$description": "the background of a page"
+    },
+    "ink": {
+      "$type": "color",
+      "$value": "#0f172a",
+      "$description": "text and headlines"
+    },
+    "ink-soft": {
+      "$type": "color",
+      "$value": "#6a6f7b",
+      "$description": "second text, dates, captions"
+    },
+    "line": {
+      "$type": "color",
+      "$value": "#d9dadd",
+      "$description": "thin lines"
+    },
+    "quiet": {
+      "$type": "color",
+      "$value": "#f5efe3",
+      "$description": "a quiet panel or a form field"
+    },
+    "main": {
+      "$type": "color",
+      "$value": "#009bc1",
+      "$description": "the main colour"
+    },
+    "link": {
+      "$type": "color",
+      "$value": "#0a7d99",
+      "$description": "links on the page"
+    },
+    "link-visited": {
+      "$type": "color",
+      "$value": "#0c4f67",
+      "$description": "links already opened"
+    },
+    "button": {
+      "$type": "color",
+      "$value": "#0a7d99",
+      "$description": "the background of a button"
+    },
+    "button-text": {
+      "$type": "color",
+      "$value": "#ffffff",
+      "$description": "the words on a button"
+    },
+    "wall": {
+      "$type": "color",
+      "$value": "#0b2a36",
+      "$description": "the full colour behind a headline or a picture"
+    },
+    "wall-head": {
+      "$type": "color",
+      "$value": "#ffffff",
+      "$description": "a headline on that colour"
+    },
+    "wall-text": {
+      "$type": "color",
+      "$value": "#ffffff",
+      "$description": "small text on that colour"
+    }
+  },
+  "font": {
+    "en": {
+      "head": {
+        "$type": "fontFamily",
+        "$value": [
+          "Plus Jakarta Sans"
+        ]
+      },
+      "text": {
+        "$type": "fontFamily",
+        "$value": [
+          "Plus Jakarta Sans"
+        ]
+      },
+      "weight-head": {
+        "$type": "fontWeight",
+        "$value": 600
+      },
+      "weight-text": {
+        "$type": "fontWeight",
+        "$value": 400
+      },
+      "weight-strong": {
+        "$type": "fontWeight",
+        "$value": 700
+      },
+      "lines-head": {
+        "$type": "number",
+        "$value": 1.1
+      },
+      "lines-text": {
+        "$type": "number",
+        "$value": 1.5
+      }
+    },
+    "ar": {
+      "head": {
+        "$type": "fontFamily",
+        "$value": [
+          "Noto Sans Arabic"
+        ]
+      },
+      "text": {
+        "$type": "fontFamily",
+        "$value": [
+          "Noto Sans Arabic"
+        ]
+      },
+      "weight-head": {
+        "$type": "fontWeight",
+        "$value": 600
+      },
+      "weight-text": {
+        "$type": "fontWeight",
+        "$value": 400
+      },
+      "weight-strong": {
+        "$type": "fontWeight",
+        "$value": 700
+      },
+      "lines-head": {
+        "$type": "number",
+        "$value": 1.36
+      },
+      "lines-text": {
+        "$type": "number",
+        "$value": 1.75
+      }
+    }
+  },
+  "contrast": {
+    "$description": "Pairs that pass. text: 4.5 to 1 or more. large: 3 to 1 or more, for large text and icons.",
+    "$extensions": {
+      "text": [
+        [
+          "Ink",
+          "White",
+          17.8
+        ],
+        [
+          "Ink",
+          "Paper",
+          15.5
+        ],
+        [
+          "Harbour blue",
+          "White",
+          15.0
+        ],
+        [
+          "Harbour blue",
+          "Paper",
+          13.1
+        ],
+        [
+          "Yellow",
+          "Ink",
+          10.5
+        ],
+        [
+          "Yellow",
+          "Harbour blue",
+          8.8
+        ],
+        [
+          "Teal",
+          "Ink",
+          8.0
+        ],
+        [
+          "Teal",
+          "Harbour blue",
+          6.7
+        ],
+        [
+          "Purple",
+          "White",
+          6.4
+        ],
+        [
+          "Purple",
+          "Paper",
+          5.6
+        ],
+        [
+          "Cyan",
+          "Ink",
+          5.4
+        ],
+        [
+          "Cyan",
+          "Harbour blue",
+          4.6
+        ]
+      ],
+      "large": [
+        [
+          "Purple",
+          "Yellow",
+          3.7
+        ],
+        [
+          "Cyan",
+          "White",
+          3.2
+        ]
+      ]
+    }
+  },
+  "fonts-link": {
+    "$description": "https://fonts.bhd.om/css2?family=Plus+Jakarta+Sans:wght@400;600;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap"
+  }
+}

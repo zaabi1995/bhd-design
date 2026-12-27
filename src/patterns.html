@@ -4,22 +4,25 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Interaction patterns · BHD Design</title>
+  <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
   <link rel="stylesheet" href="/tokens.css">
+  <link rel="stylesheet" href="/themes/bhd.css">
+  <link rel="stylesheet" href="https://fonts.bhd.om/css2?family=Plus+Jakarta+Sans:wght@400;600;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap">
   <link rel="stylesheet" href="/interactions.css">
   <script src="/dark-mode.js"></script>
   <style>
-    *{box-sizing:border-box} body{margin:0;background:var(--background);color:var(--foreground);font:15px/1.5 system-ui,sans-serif}
+    *{box-sizing:border-box} input{accent-color:var(--primary)} body{margin:0;background:var(--background);color:var(--foreground);font:16px/1.5 var(--font-text)}
     main{max-width:980px;margin:auto;padding:2rem 1rem 5rem} header{display:flex;justify-content:space-between;gap:1rem;align-items:center;margin-bottom:2rem}
-    h1{font-size:clamp(2rem,6vw,4rem);line-height:1;margin:.5rem 0} h2{font-size:1rem;margin:0 0 .8rem}.lead{color:var(--muted-foreground);max-width:64ch}
+    h1{font-size:clamp(2rem,6vw,4rem);font-weight:600;letter-spacing:-.015em;line-height:1.1;margin:.5rem 0} h2{font-size:1rem;font-weight:600;margin:0 0 .8rem}.lead{color:var(--muted-foreground);max-width:64ch}
     .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}.card{border:1px solid var(--border);border-radius:var(--radius-xl);padding:1rem;background:var(--card);min-height:170px}
     button{font:inherit;border:1px solid var(--border);border-radius:var(--radius-md);padding:.7rem 1rem;background:var(--primary);color:var(--primary-foreground);cursor:pointer}
-    .ghost{background:var(--card);color:var(--foreground)} .drop{padding:2rem;text-align:center}.list{height:125px}.list div{padding:.55rem;border-bottom:1px solid var(--border)}
-    .stamp{display:inline-block;border:3px double var(--primary);color:var(--primary);padding:.5rem;font-weight:800;text-transform:uppercase}.receipt{background:var(--muted);padding:1rem}.paper{background:var(--card);padding:1rem;font-family:monospace}
+    .ghost{background:var(--card);color:var(--foreground)} .drop{display:block;padding:2rem;text-align:center}.list{height:125px}.list div{padding:.55rem;border-bottom:1px solid var(--border)}
+    .stamp{display:inline-block;border:3px double var(--primary);color:var(--primary);padding:.5rem;font-weight:700}.receipt{background:var(--muted);padding:1rem}.paper{background:var(--card);padding:1rem;font-family:monospace}
   </style>
 </head>
 <body>
 <main>
-  <header><a href="/">← Design system</a><button class="ghost" data-bhd-sound-toggle><span class="bhd-sound-toggle__on">Sound on</span><span class="bhd-sound-toggle__off">Sound off</span></button></header>
+  <header><a class="bhd-logo" href="/" aria-label="BHD Group, design.bhd.om"></a><button class="ghost" data-bhd-sound-toggle><span class="bhd-sound-toggle__on">Sound on</span><span class="bhd-sound-toggle__off">Sound off</span></button></header>
   <p class="lead">BHD Interaction System v2</p>
   <h1 data-bhd-scramble="Useful motion, meaningful sound.">Useful motion, meaningful sound.</h1>
   <p class="lead">Production-ready interaction primitives inspired by DQNamo, paired with optional UISFX cues. Every pattern preserves visible feedback, keyboard access, RTL, reduced motion, and silence by default.</p>

@@ -1,6 +1,6 @@
-/* bhd brand theme — https://design.bhd.om/themes/bhd.css
+/* BHD Group: colours and typefaces of the brand guideline. https://design.bhd.om/themes/bhd.css
  * @import "tailwindcss"; @import "https://design.bhd.om/themes/bhd.css";
- * primary #009bc1 */
+ * primary #0a7d99 */
 @theme {
   --color-brand-50:#e6f7fb;
   --color-bhd-50:#e6f7fb;
@@ -10,20 +10,109 @@
   --color-bhd-200:#99dfec;
   --color-brand-300:#5fcbe0;
   --color-bhd-300:#5fcbe0;
-  --color-brand-400:#26b4d3;
+  --color-brand-400:#009bc1;
   --color-bhd-400:#26b4d3;
-  --color-brand-500:#009bc1;
+  --color-brand-500:#0a7d99;
   --color-bhd-500:#009bc1;
-  --color-brand-600:#0086a8;
+  --color-brand-600:#0b6e88;
   --color-bhd-600:#0086a8;
-  --color-brand-700:#006f8c;
+  --color-brand-700:#0b5e78;
   --color-bhd-700:#006f8c;
-  --color-brand-800:#005a72;
+  --color-brand-800:#0c4f67;
   --color-bhd-800:#005a72;
-  --color-brand-900:#094a5d;
+  --color-brand-900:#0c3d4f;
   --color-bhd-900:#094a5d;
-  --color-brand-950:#04303d;
+  --color-brand-950:#0b2a36;
   --color-bhd-950:#04303d;
-  --color-primary:#009bc1; --color-primary-foreground:#ffffff;
-  --font-sans:"IBM Plex Sans Arabic",ui-sans-serif,system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --color-cyan:#009bc1;
+  --color-purple:#824598;
+  --color-yellow:#ffbb00;
+  --color-teal:#45c0ba;
+  --color-ink:#0f172a;
+  --color-harbour-blue:#0b2a36;
+  --color-paper:#f5efe3;
+  --color-white:#ffffff;
+  --color-page:#ffffff;
+  --color-ink-soft:#6a6f7b;
+  --color-line:#d9dadd;
+  --color-quiet:#f5efe3;
+  --color-main:#009bc1;
+  --color-link:#0a7d99;
+  --color-link-visited:#0c4f67;
+  --color-button:#0a7d99;
+  --color-button-text:#ffffff;
+  --color-wall:#0b2a36;
+  --color-wall-head:#ffffff;
+  --color-wall-text:#ffffff;
+  --color-primary:#0a7d99; --color-primary-foreground:#ffffff;
+  --font-sans:"Plus Jakarta Sans","Noto Sans Arabic",ui-sans-serif,system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --font-sans--font-feature-settings:normal;
+  --font-head:"Plus Jakarta Sans","Noto Sans Arabic",ui-sans-serif,system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
 }
+
+/* Pages without Tailwind: load tokens.css first, then this file. */
+:root, .light {
+  --cyan:#009bc1;
+  --purple:#824598;
+  --yellow:#ffbb00;
+  --teal:#45c0ba;
+  --ink:#0f172a;
+  --harbour-blue:#0b2a36;
+  --paper:#f5efe3;
+  --white:#ffffff;
+  --color-page:#ffffff;
+  --color-ink:#0f172a;
+  --color-ink-soft:#6a6f7b;
+  --color-line:#d9dadd;
+  --color-quiet:#f5efe3;
+  --color-main:#009bc1;
+  --color-link:#0a7d99;
+  --color-link-visited:#0c4f67;
+  --color-button:#0a7d99;
+  --color-button-text:#ffffff;
+  --color-wall:#0b2a36;
+  --color-wall-head:#ffffff;
+  --color-wall-text:#ffffff;
+  --font-text:"Plus Jakarta Sans","Noto Sans Arabic",ui-sans-serif,system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --font-head:"Plus Jakarta Sans","Noto Sans Arabic",ui-sans-serif,system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+}
+:root:lang(ar) {
+  --font-text:"Noto Sans Arabic","Plus Jakarta Sans",ui-sans-serif,system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --font-head:"Noto Sans Arabic","Plus Jakarta Sans",ui-sans-serif,system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+}
+.dark {
+  --color-ink:#ffffff;
+  --color-ink-soft:#bbc3c7;
+  --color-line:#415962;
+  --color-quiet:#1f3b46;
+  --color-page:#0b2a36;
+  --color-link:#009bc1;
+  --color-link-visited:#5fcbe0;
+  --color-button:#009bc1;
+  --color-button-text:#0f172a;
+}
+:root, .light, .dark {
+  --background:var(--color-page);
+  --foreground:var(--color-ink);
+  --card:var(--color-page);
+  --card-foreground:var(--color-ink);
+  --popover:var(--color-page);
+  --popover-foreground:var(--color-ink);
+  --primary:var(--color-button);
+  --primary-foreground:var(--color-button-text);
+  --secondary:var(--color-quiet);
+  --secondary-foreground:var(--color-ink);
+  --muted:var(--color-quiet);
+  --muted-foreground:var(--color-ink-soft);
+  --accent:var(--color-quiet);
+  --accent-foreground:var(--color-ink);
+  --mono:var(--color-ink);
+  --mono-foreground:var(--color-page);
+  --border:var(--color-line);
+  --input:var(--color-line);
+  --ring:var(--color-link);
+}
+:root .bhd-base, :root .bhd-cmdk { font-family:var(--font-text); font-feature-settings:normal; }
+/* The logo: <span class="bhd-logo" role="img" aria-label="BHD Group"></span>. Never narrower than 160 px. White on dark, no box. */
+.bhd-logo { display:inline-block; flex:none; block-size:30px; aspect-ratio:317.222/57.570; background:url(https://design.bhd.om/logos/bhd-group-logo-on-light.svg) center/contain no-repeat; }
+.dark .bhd-logo { background-image:url(https://design.bhd.om/logos/bhd-group-logo-white.svg); }

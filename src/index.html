@@ -7,26 +7,27 @@
   <meta name="description" content="Shared tokens, interaction patterns, optional semantic sound, RTL utilities, and admin shell for the BHD Group portfolio.">
   <meta name="theme-color" content="#009bc1">
   <link rel="canonical" href="https://design.bhd.om/">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="BHD Design · Shared design system">
   <meta property="og:description" content="One palette and one shell for every BHD Group site: CSS tokens, dark mode, Cmd+K, RTL utilities and an admin shell.">
   <meta property="og:url" content="https://design.bhd.om/">
-  <meta property="og:image" content="https://design.bhd.om/og.png">
+  <meta property="og:image" content="https://design.bhd.om/og.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="BHD Design · Shared design system">
   <meta name="twitter:description" content="The BHD Group shared design system: one palette and one shell for every group site.">
-  <meta name="twitter:image" content="https://design.bhd.om/og.png">
+  <meta name="twitter:image" content="https://design.bhd.om/og.jpg">
 
   <link rel="stylesheet" href="/tokens.css">
+  <link rel="stylesheet" href="/themes/bhd.css">
   <link rel="stylesheet" href="/rtl.css">
   <link rel="stylesheet" href="/skeleton.css">
   <link rel="stylesheet" href="/cmdk.css">
   <link rel="stylesheet" href="/currency.css">
   <link rel="stylesheet" href="/interactions.css">
   <script src="/currency.js" defer></script>
-  <link rel="stylesheet" href="https://fonts.bhd.om/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.bhd.om/css2?family=Plus+Jakarta+Sans:wght@400;600;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap">
 
   <script src="/dark-mode.js"></script>
 
@@ -34,12 +35,13 @@
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: 'IBM Plex Sans Arabic', ui-sans-serif, system-ui, -apple-system, sans-serif;
+      font-family: var(--font-text);
       background: var(--background);
       color: var(--foreground);
       -webkit-font-smoothing: antialiased;
       line-height: 1.55;
     }
+    button { font-family: inherit; }
     a { color: var(--primary); text-decoration: none; }
     a:hover { text-decoration: underline; }
     code, pre {
@@ -57,7 +59,7 @@
       line-height: 1.55;
     }
     code:not(pre code) {
-      background: var(--muted);
+      background: var(--muted); color: var(--foreground);
       padding: 0.1rem 0.35rem;
       border-radius: var(--radius-sm);
       font-size: 0.8rem;
@@ -72,13 +74,6 @@
     header.site .inner {
       display: flex; align-items: center; justify-content: space-between; gap: 24px;
       height: 60px; max-width: 1180px;
-    }
-    header.site .brand {
-      font-weight: 600; font-size: 0.95rem; color: var(--foreground);
-      display: inline-flex; align-items: center; gap: 0.5rem; flex-shrink: 0;
-    }
-    header.site .brand .dot {
-      width: 8px; height: 8px; border-radius: 50%; background: var(--primary);
     }
     header.site nav {
       display: flex; gap: 20px; align-items: center; font-size: 0.875rem;
@@ -106,7 +101,7 @@
     .hero h1 {
       font-size: clamp(2rem, 5vw, 3.25rem);
       font-weight: 600;
-      letter-spacing: -0.025em;
+      letter-spacing: -0.015em;
       margin: 0 0 16px;
       line-height: 1.1;
     }
@@ -149,7 +144,7 @@
     .section h2 {
       font-size: 1.5rem;
       font-weight: 600;
-      letter-spacing: -0.02em;
+      letter-spacing: -0.015em;
       margin: 0 0 0.25rem;
     }
     .section .lead {
@@ -205,13 +200,8 @@
 
     .status-live { color: var(--success); font-weight: 500; }
 
-    /* Contrast (page only, shared tokens untouched): BHD cyan #009bc1 and
-       green-600 reach about 3.2:1 on white, so text and the primary button
-       use the 700 step in light mode (5.7:1). Dark mode muted text moves to
-       zinc-400 because zinc-500 on zinc-950 is about 4.1:1. */
-    html:not(.dark) a, html:not(.dark) .btn-primary { --primary: var(--color-bhd-700); }
+    /* Contrast: green-600 reaches about 3.2:1 on white. */
     html:not(.dark) .status-live { color: #15803d; }
-    .dark body { --muted-foreground: var(--color-zinc-400); }
 
     a:focus-visible, button:focus-visible {
       outline: 2px solid var(--ring); outline-offset: 2px; border-radius: 4px;
@@ -229,6 +219,7 @@
       header.site nav a { padding: 12px 0; }
       .theme-btn { min-height: 44px; }
       .hero { padding: 48px 0 32px; }
+      .section .lead, .module p, .demo-card .desc { font-size: 1rem; }
     }
 
     .demo-grid {
@@ -271,7 +262,7 @@
 
 <header class="site">
   <div class="wrap inner">
-    <span class="brand"><span class="dot"></span> design.bhd.om</span>
+    <a class="bhd-logo" href="/" aria-label="BHD Group, design.bhd.om"></a>
     <nav>
       <a href="#tokens">Tokens</a>
       <a href="#modules">Modules</a>
@@ -300,7 +291,7 @@
       <button class="btn btn-ghost" onclick="BHDCmdK.open()">Search <kbd>⌘K</kbd></button>
     </div>
     <nav class="pages" aria-label="Kit pages">
-      <a href="/brand.html">Brand guidelines</a>
+      <a href="/brand.html">Logos and colours</a>
       <a href="/ai.html">AI blocks</a>
       <a href="/orbs.html">Wait states</a>
       <a href="/admin-shell.html">Admin shell</a>
@@ -315,17 +306,23 @@
 <section class="section" id="tokens">
   <div class="wrap">
     <h2>Tokens</h2>
-    <p class="lead">Semantic CSS variables, light + dark. Anchored on the BHD cyan primary (<code>#009bc1</code>). Works with plain CSS, Tailwind v3 (arbitrary values), or Tailwind v4 (drop-in <code>@theme inline</code> block in the file).</p>
+    <p class="lead">Semantic CSS variables, light + dark. This page loads <code>tokens.css</code> and then the theme of BHD Group, <code>themes/bhd.css</code>: the main colour is cyan <code>#009bc1</code>, links and buttons are <code>#0a7d99</code>. Works with plain CSS, Tailwind v3 (arbitrary values), or Tailwind v4 (drop-in <code>@theme inline</code> block in the file).</p>
 
     <div class="swatches">
       <div class="swatch"><div class="swatch__color" style="background: var(--background); border-bottom: 1px solid var(--border)"></div><div class="swatch__meta"><div class="swatch__name">Background</div><div class="swatch__var">--background</div></div></div>
       <div class="swatch"><div class="swatch__color" style="background: var(--foreground)"></div><div class="swatch__meta"><div class="swatch__name">Foreground</div><div class="swatch__var">--foreground</div></div></div>
-      <div class="swatch"><div class="swatch__color" style="background: var(--primary)"></div><div class="swatch__meta"><div class="swatch__name">Primary (BHD cyan)</div><div class="swatch__var">--primary</div></div></div>
+      <div class="swatch"><div class="swatch__color" style="background: var(--primary)"></div><div class="swatch__meta"><div class="swatch__name">Primary (link, button)</div><div class="swatch__var">--primary</div></div></div>
       <div class="swatch"><div class="swatch__color" style="background: var(--muted)"></div><div class="swatch__meta"><div class="swatch__name">Muted</div><div class="swatch__var">--muted</div></div></div>
       <div class="swatch"><div class="swatch__color" style="background: var(--accent)"></div><div class="swatch__meta"><div class="swatch__name">Accent</div><div class="swatch__var">--accent</div></div></div>
       <div class="swatch"><div class="swatch__color" style="background: var(--destructive)"></div><div class="swatch__meta"><div class="swatch__name">Destructive</div><div class="swatch__var">--destructive</div></div></div>
       <div class="swatch"><div class="swatch__color" style="background: var(--border)"></div><div class="swatch__meta"><div class="swatch__name">Border</div><div class="swatch__var">--border</div></div></div>
       <div class="swatch"><div class="swatch__color" style="background: var(--ring)"></div><div class="swatch__meta"><div class="swatch__name">Ring</div><div class="swatch__var">--ring</div></div></div>
+      <div class="swatch"><div class="swatch__color" style="background: var(--cyan)"></div><div class="swatch__meta"><div class="swatch__name">Cyan</div><div class="swatch__var">--cyan</div></div></div>
+      <div class="swatch"><div class="swatch__color" style="background: var(--purple)"></div><div class="swatch__meta"><div class="swatch__name">Purple</div><div class="swatch__var">--purple</div></div></div>
+      <div class="swatch"><div class="swatch__color" style="background: var(--yellow)"></div><div class="swatch__meta"><div class="swatch__name">Yellow</div><div class="swatch__var">--yellow</div></div></div>
+      <div class="swatch"><div class="swatch__color" style="background: var(--teal)"></div><div class="swatch__meta"><div class="swatch__name">Teal</div><div class="swatch__var">--teal</div></div></div>
+      <div class="swatch"><div class="swatch__color" style="background: var(--harbour-blue)"></div><div class="swatch__meta"><div class="swatch__name">Harbour blue</div><div class="swatch__var">--harbour-blue</div></div></div>
+      <div class="swatch"><div class="swatch__color" style="background: var(--paper)"></div><div class="swatch__meta"><div class="swatch__name">Paper</div><div class="swatch__var">--paper</div></div></div>
     </div>
 
     <h3 style="font-size: 1rem; margin: 0.5rem 0;">Radius</h3>
@@ -345,12 +342,15 @@
     <p class="lead">Add the foundation to any BHD Group project. Interaction sound remains off until the user enables it.</p>
 
 <pre><code>&lt;link rel="stylesheet" href="https://design.bhd.om/tokens.css"&gt;
+&lt;link rel="stylesheet" href="https://design.bhd.om/themes/bhd.css"&gt;
 &lt;link rel="stylesheet" href="https://design.bhd.om/cmdk.css"&gt;
 &lt;link rel="stylesheet" href="https://design.bhd.om/interactions.css"&gt;
 &lt;script src="https://design.bhd.om/interactions.js" defer&gt;&lt;/script&gt;
 &lt;script src="https://design.bhd.om/dark-mode.js"&gt;&lt;/script&gt;</code></pre>
 
-    <p class="lead" style="margin-top: 1rem">Then on your <code>&lt;html&gt;</code>:</p>
+    <p class="lead" style="margin-top: 1rem">The theme is <code>bhd</code> for BHD Group, <code>bhd-printing</code> for BHD Printing &amp; Designing and <code>bhd-digital</code> for BHD Digital &amp; Technology. The typefaces to load are on the <a href="/brand.html">logos and colours page</a>.</p>
+
+    <p class="lead">Then on your <code>&lt;html&gt;</code>:</p>
 <pre><code>&lt;html lang="en" dir="ltr" data-bhd-theme-mode="light"&gt;</code></pre>
 
     <p class="lead">For Arabic sites, switch to:</p>
@@ -387,7 +387,7 @@
       </div>
       <div class="module">
         <h3>elements.css</h3>
-        <p>The vendor-neutral element layer: switches, checkboxes, radios, spinners, dot loaders, progress bars, badges, chips, pure-CSS tooltips, segmented controls, dividers, card lift, and inline text shimmer. Pure CSS with no JavaScript and no build step, so the PHP, Laravel, WordPress and static sites get the same controls as the React products. Reads semantic tokens, so <code>data-brand</code> reskins every element for all twelve brands, and logical properties make it RTL-safe by construction.</p>
+        <p>The vendor-neutral element layer: switches, checkboxes, radios, spinners, dot loaders, progress bars, badges, chips, pure-CSS tooltips, segmented controls, dividers, card lift, and inline text shimmer. Pure CSS with no JavaScript and no build step, so the PHP, Laravel, WordPress and static sites get the same controls as the React products. Reads semantic tokens, so <code>data-brand</code> reskins every element for each brand, and logical properties make it RTL-safe by construction.</p>
         <span class="url">https://design.bhd.om/elements.css</span>
       </div>
       <div class="module">

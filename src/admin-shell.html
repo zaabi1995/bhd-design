@@ -3,7 +3,9 @@
   BHD Admin Shell v1, demo1-inspired starter template.
   https://design.bhd.om/admin-shell.html
 
-  Self-contained: pulls tokens.css, dark-mode.js, cmdk.js from design.bhd.om.
+  Self-contained: pulls tokens.css, themes/bhd.css, dark-mode.js, cmdk.js from design.bhd.om.
+  For BHD Printing & Designing load themes/bhd-printing.css, for BHD Digital & Technology themes/bhd-digital.css,
+  with the typefaces from https://design.bhd.om/brand.html.
   Tailwind v4 CDN for fast clone-and-customize. For production, swap the CDN
   for a real build pipeline.
 
@@ -16,12 +18,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>BHD Admin Shell</title>
 
+  <link rel="icon" href="https://design.bhd.om/favicon.svg?v=2" type="image/svg+xml">
   <link rel="stylesheet" href="https://design.bhd.om/tokens.css">
+  <link rel="stylesheet" href="https://design.bhd.om/themes/bhd.css">
   <link rel="stylesheet" href="https://design.bhd.om/rtl.css">
   <link rel="stylesheet" href="https://design.bhd.om/skeleton.css">
   <link rel="stylesheet" href="https://design.bhd.om/cmdk.css">
+  <link rel="stylesheet" href="https://design.bhd.om/currency.css">
 
-  <link rel="stylesheet" href="https://fonts.bhd.om/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.bhd.om/css2?family=Plus+Jakarta+Sans:wght@400;600;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap">
 
   <script src="https://design.bhd.om/dark-mode.js"></script>
 
@@ -43,7 +48,7 @@
             destructive: { DEFAULT: 'var(--destructive)', foreground: 'var(--destructive-foreground)' },
             border: 'var(--border)'
           },
-          fontFamily: { sans: ['IBM Plex Sans Arabic', 'ui-sans-serif', 'system-ui', 'sans-serif'] }
+          fontFamily: { sans: ['var(--font-text)'] }
         }
       }
     };
@@ -54,7 +59,7 @@
   <!-- Sidebar -->
   <aside class="hidden lg:flex flex-col w-[var(--sidebar-width)] shrink-0 border-e border-border bg-card">
     <div class="h-[var(--header-height)] flex items-center px-6 border-b border-border">
-      <span class="font-semibold tracking-tight text-base">BHD Admin</span>
+      <span class="bhd-logo" role="img" aria-label="BHD Group"></span>
     </div>
     <nav class="flex-1 overflow-y-auto p-3 space-y-0.5 text-sm">
       <a href="#" class="flex items-center gap-3 px-3 py-2 rounded-md bg-accent text-accent-foreground font-medium">
@@ -99,7 +104,7 @@
                 class="hidden sm:inline-flex items-center gap-2 px-2.5 py-1.5 text-xs text-muted-foreground bg-muted/60 border border-border rounded-md hover:bg-accent">
           <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
           Search
-          <kbd class="ms-2 px-1.5 py-0.5 text-[10px] bg-background border border-border rounded">⌘K</kbd>
+          <kbd class="ms-2 px-1.5 py-0.5 text-xs bg-background border border-border rounded">⌘K</kbd>
         </button>
 
         <button onclick="BHDTheme.toggle()"
@@ -117,7 +122,7 @@
         <!-- KPI card -->
         <div class="rounded-lg border border-border bg-card p-4">
           <div class="text-xs text-muted-foreground">Revenue</div>
-          <div class="text-2xl font-semibold mt-1">OMR 12,480</div>
+          <div class="text-2xl font-semibold mt-1" data-bhd-omr="12480">OMR 12,480.000</div>
           <div class="text-xs text-green-600 mt-1">+8.2% vs last month</div>
         </div>
         <div class="rounded-lg border border-border bg-card p-4">
@@ -132,7 +137,7 @@
         </div>
         <div class="rounded-lg border border-border bg-card p-4">
           <div class="text-xs text-muted-foreground">Outstanding</div>
-          <div class="text-2xl font-semibold mt-1">OMR 3,210</div>
+          <div class="text-2xl font-semibold mt-1" data-bhd-omr="3210">OMR 3,210.000</div>
           <div class="text-xs text-amber-500 mt-1">5 overdue</div>
         </div>
       </div>
@@ -157,6 +162,7 @@
   </div>
 
   <script src="https://design.bhd.om/cmdk.js"></script>
+  <script src="https://design.bhd.om/currency.js"></script>
   <script>
     BHDCmdK.init({
       commands: [

@@ -14,5 +14,5 @@
   --color-brand-900:#09231b;
   --color-brand-950:#051611;
   --color-primary:#155340; --color-primary-foreground:#ffffff;
-  --font-sans:"IBM Plex Sans Arabic",ui-sans-serif,system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --font-sans:Inter,"IBM Plex Sans Arabic",ui-sans-serif,system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
 }

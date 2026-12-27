@@ -6,8 +6,10 @@ best idea is an MCP server, so an agent reads the brand instead of guessing it.
 We do not need to buy that. tokens.css already holds every value, so this script
 publishes the same values as machine-readable JSON at design.bhd.om/tokens.json.
 
-The CSS is the single source of truth. Never hand-edit tokens.json: edit
-tokens.css and run `npm run build:tokens`. The generated file carries a
+The CSS is the single source of truth for palette, semantic, radius, shadow, layout
+and motion. "brands" holds BHD Group, BHD Printing & Designing and BHD Digital &
+Technology, from the brand guideline (scripts/brand). Never hand-edit tokens.json:
+edit the source and run `npm run build:tokens`. The generated file carries a
 "generatedFrom" field so a stale copy is obvious.
 
 Usage:
@@ -24,6 +26,8 @@ import json
 import re
 import sys
 from pathlib import Path
+
+import brand
 
 ROOT = Path(__file__).resolve().parent.parent
 CSS = ROOT / "src" / "tokens.css"
@@ -97,6 +101,22 @@ def pick(source: dict[str, str], prefix: str) -> dict[str, str]:
     return {k[len(prefix):]: v for k, v in source.items() if k.startswith(prefix)}
 
 
+def company(key: str) -> dict:
+    """One of our three companies, for a person on brand.html and for a machine."""
+    b = brand.load(key)
+    return {
+        "name": b["name"],
+        "theme": f"https://design.bhd.om/themes/{key}.css",
+        "logo": {
+            "onLight": f"https://design.bhd.om/logos/{b['logo']}-logo-on-light.svg",
+            "onDark": f"https://design.bhd.om/logos/{b['logo']}-logo-white.svg",
+        },
+        "colors": b["hues"],
+        "roles": b["role"],
+        "fonts": {"en": b["font"]["en"], "ar": b["font"]["ar"], "link": b["fontUrl"], "letters": b["letters"]},
+    }
+
+
 def build() -> dict:
     text = strip_at_rules(strip_comments(CSS.read_text(encoding="utf-8")))
 
@@ -127,22 +147,33 @@ def build() -> dict:
             if f"--{name}" in source
         }
 
+    group = company("bhd")
     data = {
         "$schema": "https://design.bhd.om/tokens.schema.json",
         "name": "BHD Group design tokens",
         "url": "https://design.bhd.om/tokens.json",
-        "generatedFrom": "src/tokens.css",
+        "generatedFrom": "src/tokens.css and scripts/brand",
         "generator": "scripts/build_tokens_json.py",
-        "note": "Generated file. Edit tokens.css, then run npm run build:tokens.",
+        "note": "Generated file. Edit tokens.css or scripts/brand, then run npm run build:tokens.",
         "brand": {
-            "primary": root.get("--color-bhd-500", "#009bc1"),
-            "primaryName": "BHD cyan",
-            "primaryDark": root.get("--color-bhd-400", "#26b4d3"),
-            "font": "IBM Plex Sans Arabic",
+            "guideline": "Drive: BHD/BHD/01-Brand/Brand-Guidelines. On the Mac: ~/claude/tools/brand-system",
+            "primary": group["roles"]["button"],
+            "primaryName": "dark cyan, for links and buttons",
+            "primaryDark": group["roles"]["main"],
+            "main": group["roles"]["main"],
+            "mainName": "BHD cyan, for walls and large words",
+            "font": group["fonts"]["en"]["text"],
+            "fontArabic": group["fonts"]["ar"]["text"],
             "fontSource": "https://fonts.bhd.om",
             "iconSource": "https://design.bhd.om/fa (FontAwesome 7.2 Pro, self-hosted)",
             "currency": "OMR, 3 decimals, official Central Bank of Oman rial sign via BHDCurrency",
         },
+        "brands": {
+            "bhd": group,
+            "bhd-printing": company("bhd-printing"),
+            "bhd-digital": company("bhd-digital"),
+        },
+        "semanticNote": "palette and semantic are the values of tokens.css without a theme. Our three companies take brands.",
         "palette": {
             "bhd": pick(root, "--color-bhd-"),
             "zinc": pick(root, "--color-zinc-"),
@@ -163,12 +194,15 @@ def build() -> dict:
             "rule": "Animate opacity and transform only. Always honour prefers-reduced-motion.",
         },
         "rules": [
-            "Cyan marks action, focus, selection or live status. It is not decoration.",
+            "A page wears one strong colour. A link or a button is #0a7d99 with white words for BHD Group, #0099c8 with black words for BHD Printing & Designing, #824598 with white words for BHD Digital & Technology.",
+            "The logo is always the file, never typed or redrawn. On a dark or coloured ground it is white, with no box. No logo on yellow or teal.",
+            "No colour gradients and no spaced capitals. Text on a phone is 16 px or more, labels 12 px or more.",
             "Never letter-space Arabic. It breaks the cursive join. Use kashida (U+0640) for emphasis.",
             "Icons come from FontAwesome 7.2 Pro at design.bhd.om/fa. Never emojis.",
             "Fonts load from fonts.bhd.om. Never fonts.googleapis.com or fonts.gstatic.com.",
             "Prefer borders and surface contrast to shadows. Elevation is for overlays only.",
             "Every OMR amount uses the official rial sign through BHDCurrency, on the left, 3 decimals.",
+            "Arabic is 15 percent larger than the English beside it.",
             "A model-driven wait uses a named BHD Orb state, not a generic spinner.",
         ],
     }

@@ -13,6 +13,11 @@
  *   <link rel="stylesheet" href="https://design.bhd.om/tokens.css">
  *   <html class="light"> or <html class="dark">
  *   color: var(--foreground); background: var(--background);
+ *
+ * BHD Group, BHD Printing & Designing and BHD Digital & Technology load their theme after this file:
+ *   <link rel="stylesheet" href="https://design.bhd.om/themes/bhd.css">   (or bhd-printing.css, bhd-digital.css)
+ * The theme brings the colours and typefaces of the brand guideline. The values below stay as they are:
+ * products of other companies load this file without a theme.
  */
 
 /* Zinc scale (matches Tailwind v4 default, repeated for non-Tailwind consumers) */
