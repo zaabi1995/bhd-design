@@ -158,10 +158,10 @@ def build() -> dict:
         "brand": {
             "guideline": "Drive: BHD/BHD/01-Brand/Brand-Guidelines. On the Mac: ~/claude/tools/brand-system",
             "primary": group["roles"]["button"],
-            "primaryName": "dark cyan, for links and buttons",
+            "primaryName": "deep blue, for links and buttons",
             "primaryDark": group["roles"]["main"],
             "main": group["roles"]["main"],
-            "mainName": "BHD cyan, for walls and large words",
+            "mainName": "deep blue, for walls and large words",
             "font": group["fonts"]["en"]["text"],
             "fontArabic": group["fonts"]["ar"]["text"],
             "fontSource": "https://fonts.bhd.om",

@@ -4,7 +4,7 @@
  *
  * Drop-in semantic + scale variables for the entire BHD-Group portfolio.
  * Model lifted from Metronic v9.4.12 (Tailwind v4 @theme inline pattern),
- * palette anchored on the BHD cyan primary (#009bc1) + neutral zinc scale.
+ * palette anchored on the BHD Group deep blue primary (#0a4d8c) + neutral zinc scale.
  *
  * Works with: plain CSS, Tailwind v3 (via arbitrary values), Tailwind v4
  * (drop the @theme inline block in), Sass, any framework.
@@ -36,18 +36,18 @@
   --color-zinc-900: oklch(21.0% 0.008 286);
   --color-zinc-950: oklch(14.1% 0.006 286);
 
-  /* BHD brand primary (cyan #009bc1 — the BHD-Group accent, matches bhd.om + BHD-ERP) */
-  --color-bhd-50:  #e6f7fb;
-  --color-bhd-100: #c2ecf4;
-  --color-bhd-200: #99dfec;
-  --color-bhd-300: #5fcbe0;
-  --color-bhd-400: #26b4d3;
-  --color-bhd-500: #009bc1;  /* BHD canonical cyan */
-  --color-bhd-600: #0086a8;
-  --color-bhd-700: #006f8c;
-  --color-bhd-800: #005a72;
-  --color-bhd-900: #094a5d;
-  --color-bhd-950: #04303d;
+  /* BHD brand primary (deep blue #0a4d8c — the BHD-Group accent, matches bhd.om + BHD-ERP) */
+  --color-bhd-50:  #f3f6f9;
+  --color-bhd-100: #e6edf4;
+  --color-bhd-200: #c2d2e2;
+  --color-bhd-300: #91afcb;
+  --color-bhd-400: #5482ae;
+  --color-bhd-500: #0a4d8c;  /* BHD Group deep blue */
+  --color-bhd-600: #09447b;
+  --color-bhd-700: #073765;
+  --color-bhd-800: #0c3560;
+  --color-bhd-900: #04203b;
+  --color-bhd-950: #031424;
 
   --color-red-600: #dc2626;
   --color-green-600: #16a34a;
