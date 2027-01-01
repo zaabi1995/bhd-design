@@ -16,7 +16,6 @@ The companies and products of the group, as [bhd.om](https://bhd.om/companies/) 
 | **Mithaq** | [mithaq.om](https://mithaq.om/) | Bilingual Arabic and English board management software, deployable on cloud or fully on-premise. |
 | **Cardify** | [cardify.om](https://cardify.om/) | Digital and printed business cards with a built-in card scanner, QR vCard, and Apple and Google Wallet passes. |
 | **Splitty** | [splitty.om](https://splitty.om/) | Group expense splitting for trips and shared homes in 52 languages, with one shared kitty, live balances and one payment each to settle. |
-| **Pinned** | [bhd.om/pinned](https://bhd.om/pinned/) | macOS menu bar app for what a connection is really doing: live speed, which app is using it, latency under load, and a data cap on your billing cycle. |
 | **Dardasha** | [dardasha.om](https://dardasha.om/) | WhatsApp Business platform: a multi-number shared inbox, bulk campaigns and a REST API. |
 | **Paper & Pen** | [paperandpen.om](https://paperandpen.om/) | Cloud invoicing and ERP software: invoicing is free for up to 3 users, accounting, inventory and HR are paid modules. Available in five languages. |
 | **Q+** | [qplus.om](https://qplus.om/) | Business operating system for service shops in Oman: a live queue, quick sale and payments, automatic VAT, loyalty and an owner view, from a phone. |
