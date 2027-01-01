@@ -104,8 +104,8 @@ def plain(b):
         ":root, .light, .dark {"]+["  --%s:var(--color-%s);"%kv for kv in PLAIN]+["}",
         ":root .bhd-base, :root .bhd-cmdk { font-family:var(--font-text); font-feature-settings:%s; }"%b["letters"],
         '/* The logo: <span class="bhd-logo" role="img" aria-label="%s"></span>. Never narrower than 160 px. White on dark, no box. */'%b["title"].replace("&","&amp;"),
-        ".bhd-logo { display:inline-block; flex:none; block-size:%dpx; aspect-ratio:%s; background:url(https://design.bhd.om/logos/%s-logo-on-light.svg?v=3) center/contain no-repeat; }"%(30 if b["logo"]=="bhd-group" else 48,aspect(b["logo"]),b["logo"]),
-        ".dark .bhd-logo { background-image:url(https://design.bhd.om/logos/%s-logo-white.svg?v=3); }"%b["logo"]]
+        ".bhd-logo { display:inline-block; flex:none; block-size:%dpx; aspect-ratio:%s; background:url(https://design.bhd.om/logos/%s-logo-on-light.svg?v=4) center/contain no-repeat; }"%(30 if b["logo"]=="bhd-group" else 48,aspect(b["logo"]),b["logo"]),
+        ".dark .bhd-logo { background-image:url(https://design.bhd.om/logos/%s-logo-white.svg?v=4); }"%b["logo"]]
 
 def main(outdir):
     os.makedirs(os.path.join(outdir,"themes"), exist_ok=True)

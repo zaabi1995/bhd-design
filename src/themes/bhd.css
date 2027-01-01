@@ -114,5 +114,5 @@
 }
 :root .bhd-base, :root .bhd-cmdk { font-family:var(--font-text); font-feature-settings:normal; }
 /* The logo: <span class="bhd-logo" role="img" aria-label="BHD Group"></span>. Never narrower than 160 px. White on dark, no box. */
-.bhd-logo { display:inline-block; flex:none; block-size:30px; aspect-ratio:358.34/57.9; background:url(https://design.bhd.om/logos/bhd-group-logo-on-light.svg?v=3) center/contain no-repeat; }
-.dark .bhd-logo { background-image:url(https://design.bhd.om/logos/bhd-group-logo-white.svg?v=3); }
+.bhd-logo { display:inline-block; flex:none; block-size:30px; aspect-ratio:358.34/57.9; background:url(https://design.bhd.om/logos/bhd-group-logo-on-light.svg?v=4) center/contain no-repeat; }
+.dark .bhd-logo { background-image:url(https://design.bhd.om/logos/bhd-group-logo-white.svg?v=4); }
