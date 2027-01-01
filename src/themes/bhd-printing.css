@@ -96,5 +96,5 @@
 }
 :root .bhd-base, :root .bhd-cmdk { font-family:var(--font-text); font-feature-settings:"ss03"; }
 /* The logo: <span class="bhd-logo" role="img" aria-label="BHD Printing &amp; Designing"></span>. Never narrower than 160 px. White on dark, no box. */
-.bhd-logo { display:inline-block; flex:none; block-size:30px; aspect-ratio:361.440/61.480; background:url(https://design.bhd.om/logos/bhd-printing-logo-on-light.svg) center/contain no-repeat; }
-.dark .bhd-logo { background-image:url(https://design.bhd.om/logos/bhd-printing-logo-white.svg); }
+.bhd-logo { display:inline-block; flex:none; block-size:30px; aspect-ratio:3.037; background:url(https://design.bhd.om/logos/bhd-printing-logo-on-light.svg?v=2) center/contain no-repeat; }
+.dark .bhd-logo { background-image:url(https://design.bhd.om/logos/bhd-printing-logo-white.svg?v=2); }

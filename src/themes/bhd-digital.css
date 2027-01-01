@@ -95,5 +95,5 @@
 }
 :root .bhd-base, :root .bhd-cmdk { font-family:var(--font-text); font-feature-settings:normal; }
 /* The logo: <span class="bhd-logo" role="img" aria-label="BHD Digital &amp; Technology"></span>. Never narrower than 160 px. White on dark, no box. */
-.bhd-logo { display:inline-block; flex:none; block-size:30px; aspect-ratio:342.130/61.480; background:url(https://design.bhd.om/logos/bhd-digital-logo-on-light.svg) center/contain no-repeat; }
-.dark .bhd-logo { background-image:url(https://design.bhd.om/logos/bhd-digital-logo-white.svg); }
+.bhd-logo { display:inline-block; flex:none; block-size:30px; aspect-ratio:3.897; background:url(https://design.bhd.om/logos/bhd-digital-logo-on-light.svg?v=2) center/contain no-repeat; }
+.dark .bhd-logo { background-image:url(https://design.bhd.om/logos/bhd-digital-logo-white.svg?v=2); }
