@@ -11,8 +11,7 @@ The companies and products of the group, as [bhd.om](https://bhd.om/companies/) 
 | Name | Site | What it does |
 |---|---|---|
 | **BHD Printing & Designing** | [bhdoman.com](https://bhdoman.com/) | Commercial printer in Muscat: digital and large format printing, packaging, cups and stickers. |
-| **BHD Digital & Technology** | [bhd.om/tech](https://bhd.om/tech/) | Parent technology company: ERP, software, systems integration and applied AI in live operations, with Tech Foundry as its AI lab. |
-| **Tech Foundry** | [bhd.om/tf](https://bhd.om/tf/) | Applied AI lab of BHD Digital & Technology: AI agents, workflow automation, product incubation, Dardasha, and PACE. |
+| **BHD Digital & Technology** | [bhd.om/tech](https://bhd.om/tech/) | Parent technology company: websites, online stores, mobile apps, ERP, integration, AI agents and automation. |
 | **Hosn** | [hosn.om](https://hosn.om/) | Air-gapped, Arabic-first AI deployed on hardware the institution owns, with private on-premise models, local control and a permanent licence. |
 | **Mithaq** | [mithaq.om](https://mithaq.om/) | Bilingual Arabic and English board management software, deployable on cloud or fully on-premise. |
 | **Cardify** | [cardify.om](https://cardify.om/) | Digital and printed business cards with a built-in card scanner, QR vCard, and Apple and Google Wallet passes. |
