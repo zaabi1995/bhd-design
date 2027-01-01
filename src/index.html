@@ -5,19 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>BHD Design · design.bhd.om</title>
   <meta name="description" content="Shared tokens, interaction patterns, optional semantic sound, RTL utilities, and admin shell for the BHD Group portfolio.">
-  <meta name="theme-color" content="#009bc1">
+  <meta name="theme-color" content="#0a4d8c">
   <link rel="canonical" href="https://design.bhd.om/">
-  <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="icon" href="/favicon.svg?v=4" type="image/svg+xml">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="BHD Design · Shared design system">
   <meta property="og:description" content="One palette and one shell for every BHD Group site: CSS tokens, dark mode, Cmd+K, RTL utilities and an admin shell.">
   <meta property="og:url" content="https://design.bhd.om/">
-  <meta property="og:image" content="https://design.bhd.om/og.jpg">
+  <meta property="og:image" content="https://design.bhd.om/og.jpg?v=2">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="BHD Design · Shared design system">
   <meta name="twitter:description" content="The BHD Group shared design system: one palette and one shell for every group site.">
-  <meta name="twitter:image" content="https://design.bhd.om/og.jpg">
+  <meta name="twitter:image" content="https://design.bhd.om/og.jpg?v=2">
 
   <link rel="stylesheet" href="/tokens.css">
   <link rel="stylesheet" href="/themes/bhd.css">
@@ -306,7 +306,7 @@
 <section class="section" id="tokens">
   <div class="wrap">
     <h2>Tokens</h2>
-    <p class="lead">Semantic CSS variables, light + dark. This page loads <code>tokens.css</code> and then the theme of BHD Group, <code>themes/bhd.css</code>: the main colour is cyan <code>#009bc1</code>, links and buttons are <code>#0a7d99</code>. Works with plain CSS, Tailwind v3 (arbitrary values), or Tailwind v4 (drop-in <code>@theme inline</code> block in the file).</p>
+    <p class="lead">Semantic CSS variables, light + dark. This page loads <code>tokens.css</code> and then the theme of BHD Group, <code>themes/bhd.css</code>: the main colour is deep blue <code>#0a4d8c</code>, for links and buttons too. Works with plain CSS, Tailwind v3 (arbitrary values), or Tailwind v4 (drop-in <code>@theme inline</code> block in the file).</p>
 
     <div class="swatches">
       <div class="swatch"><div class="swatch__color" style="background: var(--background); border-bottom: 1px solid var(--border)"></div><div class="swatch__meta"><div class="swatch__name">Background</div><div class="swatch__var">--background</div></div></div>
@@ -317,11 +317,11 @@
       <div class="swatch"><div class="swatch__color" style="background: var(--destructive)"></div><div class="swatch__meta"><div class="swatch__name">Destructive</div><div class="swatch__var">--destructive</div></div></div>
       <div class="swatch"><div class="swatch__color" style="background: var(--border)"></div><div class="swatch__meta"><div class="swatch__name">Border</div><div class="swatch__var">--border</div></div></div>
       <div class="swatch"><div class="swatch__color" style="background: var(--ring)"></div><div class="swatch__meta"><div class="swatch__name">Ring</div><div class="swatch__var">--ring</div></div></div>
-      <div class="swatch"><div class="swatch__color" style="background: var(--cyan)"></div><div class="swatch__meta"><div class="swatch__name">Cyan</div><div class="swatch__var">--cyan</div></div></div>
+      <div class="swatch"><div class="swatch__color" style="background: var(--sky)"></div><div class="swatch__meta"><div class="swatch__name">Sky</div><div class="swatch__var">--sky</div></div></div>
       <div class="swatch"><div class="swatch__color" style="background: var(--purple)"></div><div class="swatch__meta"><div class="swatch__name">Purple</div><div class="swatch__var">--purple</div></div></div>
       <div class="swatch"><div class="swatch__color" style="background: var(--yellow)"></div><div class="swatch__meta"><div class="swatch__name">Yellow</div><div class="swatch__var">--yellow</div></div></div>
-      <div class="swatch"><div class="swatch__color" style="background: var(--teal)"></div><div class="swatch__meta"><div class="swatch__name">Teal</div><div class="swatch__var">--teal</div></div></div>
-      <div class="swatch"><div class="swatch__color" style="background: var(--harbour-blue)"></div><div class="swatch__meta"><div class="swatch__name">Harbour blue</div><div class="swatch__var">--harbour-blue</div></div></div>
+      <div class="swatch"><div class="swatch__color" style="background: var(--green)"></div><div class="swatch__meta"><div class="swatch__name">Green</div><div class="swatch__var">--green</div></div></div>
+      <div class="swatch"><div class="swatch__color" style="background: var(--deep-blue)"></div><div class="swatch__meta"><div class="swatch__name">Deep blue</div><div class="swatch__var">--deep-blue</div></div></div>
       <div class="swatch"><div class="swatch__color" style="background: var(--paper)"></div><div class="swatch__meta"><div class="swatch__name">Paper</div><div class="swatch__var">--paper</div></div></div>
     </div>
 
@@ -348,7 +348,7 @@
 &lt;script src="https://design.bhd.om/interactions.js" defer&gt;&lt;/script&gt;
 &lt;script src="https://design.bhd.om/dark-mode.js"&gt;&lt;/script&gt;</code></pre>
 
-    <p class="lead" style="margin-top: 1rem">The theme is <code>bhd</code> for BHD Group, <code>bhd-printing</code> for BHD Printing &amp; Designing and <code>bhd-digital</code> for BHD Digital &amp; Technology. The typefaces to load are on the <a href="/brand.html">logos and colours page</a>.</p>
+    <p class="lead" style="margin-top: 1rem">The theme is <code>bhd</code> for BHD Group, <code>bhd-printing</code> for BHD Printing &amp; Designing, <code>bhd-designing</code> for BHD Designing and <code>bhd-digital</code> for BHD Digital &amp; Technology. The typefaces to load are on the <a href="/brand.html">logos and colours page</a>.</p>
 
     <p class="lead">Then on your <code>&lt;html&gt;</code>:</p>
 <pre><code>&lt;html lang="en" dir="ltr" data-bhd-theme-mode="light"&gt;</code></pre>

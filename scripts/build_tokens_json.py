@@ -7,7 +7,7 @@ We do not need to buy that. tokens.css already holds every value, so this script
 publishes the same values as machine-readable JSON at design.bhd.om/tokens.json.
 
 The CSS is the single source of truth for palette, semantic, radius, shadow, layout
-and motion. "brands" holds BHD Group, BHD Printing & Designing and BHD Digital &
+and motion. "brands" holds BHD Group, BHD Printing & Designing, BHD Designing and BHD Digital &
 Technology, from the brand guideline (scripts/brand). Never hand-edit tokens.json:
 edit the source and run `npm run build:tokens`. The generated file carries a
 "generatedFrom" field so a stale copy is obvious.
@@ -171,6 +171,7 @@ def build() -> dict:
         "brands": {
             "bhd": group,
             "bhd-printing": company("bhd-printing"),
+            "bhd-designing": company("bhd-designing"),
             "bhd-digital": company("bhd-digital"),
         },
         "semanticNote": "palette and semantic are the values of tokens.css without a theme. Our three companies take brands.",
@@ -194,8 +195,8 @@ def build() -> dict:
             "rule": "Animate opacity and transform only. Always honour prefers-reduced-motion.",
         },
         "rules": [
-            "A page wears one strong colour. A link or a button is #0a7d99 with white words for BHD Group, #0099c8 with black words for BHD Printing & Designing, #824598 with white words for BHD Digital & Technology.",
-            "The logo is always the file, never typed or redrawn. On a dark or coloured ground it is white, with no box. No logo on yellow or teal.",
+            "A page wears one strong colour. A link or a button is #0a4d8c with white words for BHD Group, #0076ab with white words for BHD Printing & Designing, #00855f with white words for BHD Designing, #824598 with white words for BHD Digital & Technology.",
+            "The logo is always the file, never typed or redrawn. On a dark or coloured ground it is white, with no box. No logo on yellow.",
             "No colour gradients and no spaced capitals. Text on a phone is 16 px or more, labels 12 px or more.",
             "Never letter-space Arabic. It breaks the cursive join. Use kashida (U+0640) for emphasis.",
             "Icons come from FontAwesome 7.2 Pro at design.bhd.om/fa. Never emojis.",

@@ -14,8 +14,8 @@
   --color-brand-900:#371d40;
   --color-brand-950:#221228;
   --color-purple:#824598;
-  --color-cyan:#009bc1;
-  --color-yellow:#ffbb00;
+  --color-yellow:#ffb500;
+  --color-sky:#0095d9;
   --color-ink:#0f172a;
   --color-white:#ffffff;
   --color-page:#ffffff;
@@ -39,8 +39,8 @@
 /* Pages without Tailwind: load tokens.css first, then this file. */
 :root, .light {
   --purple:#824598;
-  --cyan:#009bc1;
-  --yellow:#ffbb00;
+  --yellow:#ffb500;
+  --sky:#0095d9;
   --ink:#0f172a;
   --white:#ffffff;
   --color-page:#ffffff;
@@ -95,5 +95,5 @@
 }
 :root .bhd-base, :root .bhd-cmdk { font-family:var(--font-text); font-feature-settings:normal; }
 /* The logo: <span class="bhd-logo" role="img" aria-label="BHD Digital &amp; Technology"></span>. Never narrower than 160 px. White on dark, no box. */
-.bhd-logo { display:inline-block; flex:none; block-size:30px; aspect-ratio:3.897; background:url(https://design.bhd.om/logos/bhd-digital-logo-on-light.svg?v=2) center/contain no-repeat; }
-.dark .bhd-logo { background-image:url(https://design.bhd.om/logos/bhd-digital-logo-white.svg?v=2); }
+.bhd-logo { display:inline-block; flex:none; block-size:48px; aspect-ratio:239.6/72.72; background:url(https://design.bhd.om/logos/bhd-digital-logo-on-light.svg?v=3) center/contain no-repeat; }
+.dark .bhd-logo { background-image:url(https://design.bhd.om/logos/bhd-digital-logo-white.svg?v=3); }

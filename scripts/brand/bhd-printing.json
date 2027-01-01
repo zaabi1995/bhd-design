@@ -1,9 +1,9 @@
 {
   "$description": "BHD Printing & Designing. Colours and typefaces for the website and the app.",
   "brand": {
-    "cyan": {
+    "sky": {
       "$type": "color",
-      "$value": "#0099c8"
+      "$value": "#0095d9"
     },
     "magenta": {
       "$type": "color",
@@ -11,7 +11,7 @@
     },
     "yellow": {
       "$type": "color",
-      "$value": "#ffd400"
+      "$value": "#ffb500"
     },
     "black": {
       "$type": "color",
@@ -45,37 +45,37 @@
     },
     "quiet": {
       "$type": "color",
-      "$value": "#e6f5fa",
+      "$value": "#e6f4fb",
       "$description": "a quiet panel or a form field"
     },
     "main": {
       "$type": "color",
-      "$value": "#0099c8",
+      "$value": "#0095d9",
       "$description": "the main colour"
     },
     "link": {
       "$type": "color",
-      "$value": "#007ea4",
+      "$value": "#0076ab",
       "$description": "links on the page"
     },
     "link-visited": {
       "$type": "color",
-      "$value": "#0d5269",
+      "$value": "#0d4e6d",
       "$description": "links already opened"
     },
     "button": {
       "$type": "color",
-      "$value": "#0099c8",
+      "$value": "#0076ab",
       "$description": "the background of a button"
     },
     "button-text": {
       "$type": "color",
-      "$value": "#1c1d21",
+      "$value": "#ffffff",
       "$description": "the words on a button"
     },
     "wall": {
       "$type": "color",
-      "$value": "#0099c8",
+      "$value": "#0095d9",
       "$description": "the full colour behind a headline or a picture"
     },
     "wall-head": {
@@ -171,7 +171,7 @@
         [
           "Yellow",
           "Black",
-          11.7
+          9.5
         ],
         [
           "Magenta",
@@ -179,21 +179,16 @@
           5.2
         ],
         [
-          "Cyan",
+          "Sky",
           "Black",
-          5.1
+          5.0
         ]
       ],
       "large": [
         [
-          "Magenta",
-          "Yellow",
-          3.6
-        ],
-        [
-          "Cyan",
+          "Sky",
           "White",
-          3.2
+          3.3
         ],
         [
           "Magenta",

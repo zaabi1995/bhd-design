@@ -1,35 +1,35 @@
 {
   "$description": "BHD Group. Colours and typefaces for the website and the app.",
   "brand": {
-    "cyan": {
+    "deep-blue": {
       "$type": "color",
-      "$value": "#009bc1",
-      "$description": "the main colour"
+      "$value": "#0a4d8c",
+      "$description": "the main colour: Bin Haider Darwish"
+    },
+    "yellow": {
+      "$type": "color",
+      "$value": "#ffb500",
+      "$description": "in every BHD logo, and full walls"
+    },
+    "sky": {
+      "$type": "color",
+      "$value": "#0095d9",
+      "$description": "BHD Printing"
+    },
+    "green": {
+      "$type": "color",
+      "$value": "#00855f",
+      "$description": "BHD Designing"
     },
     "purple": {
       "$type": "color",
       "$value": "#824598",
-      "$description": "the second colour"
-    },
-    "yellow": {
-      "$type": "color",
-      "$value": "#ffbb00",
-      "$description": "small parts and full walls"
-    },
-    "teal": {
-      "$type": "color",
-      "$value": "#45c0ba",
-      "$description": "small parts"
+      "$description": "BHD Technology"
     },
     "ink": {
       "$type": "color",
       "$value": "#0f172a",
       "$description": "text"
-    },
-    "harbour-blue": {
-      "$type": "color",
-      "$value": "#0b2a36",
-      "$description": "dark walls"
     },
     "paper": {
       "$type": "color",
@@ -70,22 +70,22 @@
     },
     "main": {
       "$type": "color",
-      "$value": "#009bc1",
+      "$value": "#0a4d8c",
       "$description": "the main colour"
     },
     "link": {
       "$type": "color",
-      "$value": "#0a7d99",
+      "$value": "#0a4d8c",
       "$description": "links on the page"
     },
     "link-visited": {
       "$type": "color",
-      "$value": "#0c4f67",
+      "$value": "#0c3560",
       "$description": "links already opened"
     },
     "button": {
       "$type": "color",
-      "$value": "#0a7d99",
+      "$value": "#0a4d8c",
       "$description": "the background of a button"
     },
     "button-text": {
@@ -95,7 +95,7 @@
     },
     "wall": {
       "$type": "color",
-      "$value": "#0b2a36",
+      "$value": "#0a4d8c",
       "$description": "the full colour behind a headline or a picture"
     },
     "wall-head": {
@@ -194,34 +194,19 @@
           15.5
         ],
         [
-          "Harbour blue",
+          "Yellow",
+          "Ink",
+          10.0
+        ],
+        [
+          "Deep blue",
           "White",
-          15.0
+          8.5
         ],
         [
-          "Harbour blue",
+          "Deep blue",
           "Paper",
-          13.1
-        ],
-        [
-          "Yellow",
-          "Ink",
-          10.5
-        ],
-        [
-          "Yellow",
-          "Harbour blue",
-          8.8
-        ],
-        [
-          "Teal",
-          "Ink",
-          8.0
-        ],
-        [
-          "Teal",
-          "Harbour blue",
-          6.7
+          7.4
         ],
         [
           "Purple",
@@ -234,26 +219,41 @@
           5.6
         ],
         [
-          "Cyan",
+          "Sky",
           "Ink",
-          5.4
+          5.3
         ],
         [
-          "Cyan",
-          "Harbour blue",
+          "Deep blue",
+          "Yellow",
+          4.8
+        ],
+        [
+          "Green",
+          "White",
           4.6
         ]
       ],
       "large": [
         [
-          "Purple",
-          "Yellow",
-          3.7
+          "Green",
+          "Paper",
+          4.0
         ],
         [
-          "Cyan",
+          "Green",
+          "Ink",
+          3.8
+        ],
+        [
+          "Yellow",
+          "Purple",
+          3.6
+        ],
+        [
+          "Sky",
           "White",
-          3.2
+          3.3
         ]
       ]
     }

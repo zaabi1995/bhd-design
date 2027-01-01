@@ -34,9 +34,9 @@ The site of a client, [AlMaha Marble](https://almahamarble.om), uses this design
 | File | URL | Purpose |
 |---|---|---|
 | `src/tokens.css` | `/tokens.css` | Semantic CSS variables, light + dark. Required. Products of other companies load it too, so its values stay. |
-| `src/themes/` | `/themes/bhd.css`, `/themes/bhd-printing.css`, `/themes/bhd-digital.css` | The colours, typefaces and logo of one company. Load it after `tokens.css`. The other names are Tailwind themes only. |
+| `src/themes/` | `/themes/bhd.css`, `/themes/bhd-printing.css`, `/themes/bhd-designing.css`, `/themes/bhd-digital.css` | The colours, typefaces and logo of one company. Load it after `tokens.css`. The other names are Tailwind themes only. |
 | `src/tw.js` | `/tw.js` | The same themes for a Tailwind page: `<script src="https://design.bhd.om/tw.js" data-brand="bhd"></script>`. |
-| `src/logos/` | `/logos/` | Logos of BHD Group, BHD Printing & Designing and BHD Digital & Technology, in colour and in white. |
+| `src/logos/` | `/logos/` | Logos of BHD Group, BHD Printing & Designing, BHD Designing and BHD Digital & Technology, in colour and in white. |
 | `src/brand.html` | `/brand.html` | The logos, colours and typefaces of the three companies, and where the brand guideline is. |
 | `src/dark-mode.js` | `/dark-mode.js` | Pre-DOM theme init script. Exposes `BHDTheme.set/toggle/current`. |
 | `src/rtl.css` | `/rtl.css` | Logical-property utilities for non-Tailwind projects. |

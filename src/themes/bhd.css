@@ -1,50 +1,50 @@
 /* BHD Group: colours and typefaces of the brand guideline. https://design.bhd.om/themes/bhd.css
  * @import "tailwindcss"; @import "https://design.bhd.om/themes/bhd.css";
- * primary #0a7d99 */
+ * primary #0a4d8c */
 @theme {
-  --color-brand-50:#e6f7fb;
-  --color-bhd-50:#e6f7fb;
-  --color-brand-100:#c2ecf4;
-  --color-bhd-100:#c2ecf4;
-  --color-brand-200:#99dfec;
-  --color-bhd-200:#99dfec;
-  --color-brand-300:#5fcbe0;
-  --color-bhd-300:#5fcbe0;
-  --color-brand-400:#009bc1;
-  --color-bhd-400:#26b4d3;
-  --color-brand-500:#0a7d99;
-  --color-bhd-500:#009bc1;
-  --color-brand-600:#0b6e88;
-  --color-bhd-600:#0086a8;
-  --color-brand-700:#0b5e78;
-  --color-bhd-700:#006f8c;
-  --color-brand-800:#0c4f67;
-  --color-bhd-800:#005a72;
-  --color-brand-900:#0c3d4f;
-  --color-bhd-900:#094a5d;
-  --color-brand-950:#0b2a36;
-  --color-bhd-950:#04303d;
-  --color-cyan:#009bc1;
+  --color-brand-50:#f3f6f9;
+  --color-bhd-50:#f3f6f9;
+  --color-brand-100:#e6edf4;
+  --color-bhd-100:#e6edf4;
+  --color-brand-200:#c2d2e2;
+  --color-bhd-200:#c2d2e2;
+  --color-brand-300:#91afcb;
+  --color-bhd-300:#91afcb;
+  --color-brand-400:#5482ae;
+  --color-bhd-400:#5482ae;
+  --color-brand-500:#0a4d8c;
+  --color-bhd-500:#0a4d8c;
+  --color-brand-600:#09447b;
+  --color-bhd-600:#09447b;
+  --color-brand-700:#073765;
+  --color-bhd-700:#073765;
+  --color-brand-800:#0c3560;
+  --color-bhd-800:#0c3560;
+  --color-brand-900:#04203b;
+  --color-bhd-900:#04203b;
+  --color-brand-950:#031424;
+  --color-bhd-950:#031424;
+  --color-deep-blue:#0a4d8c;
+  --color-yellow:#ffb500;
+  --color-sky:#0095d9;
+  --color-green:#00855f;
   --color-purple:#824598;
-  --color-yellow:#ffbb00;
-  --color-teal:#45c0ba;
   --color-ink:#0f172a;
-  --color-harbour-blue:#0b2a36;
   --color-paper:#f5efe3;
   --color-white:#ffffff;
   --color-page:#ffffff;
   --color-ink-soft:#6a6f7b;
   --color-line:#d9dadd;
   --color-quiet:#f5efe3;
-  --color-main:#009bc1;
-  --color-link:#0a7d99;
-  --color-link-visited:#0c4f67;
-  --color-button:#0a7d99;
+  --color-main:#0a4d8c;
+  --color-link:#0a4d8c;
+  --color-link-visited:#0c3560;
+  --color-button:#0a4d8c;
   --color-button-text:#ffffff;
-  --color-wall:#0b2a36;
+  --color-wall:#0a4d8c;
   --color-wall-head:#ffffff;
   --color-wall-text:#ffffff;
-  --color-primary:#0a7d99; --color-primary-foreground:#ffffff;
+  --color-primary:#0a4d8c; --color-primary-foreground:#ffffff;
   --font-sans:"Plus Jakarta Sans","Noto Sans Arabic",ui-sans-serif,system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
   --font-sans--font-feature-settings:normal;
   --font-head:"Plus Jakarta Sans","Noto Sans Arabic",ui-sans-serif,system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
@@ -52,12 +52,12 @@
 
 /* Pages without Tailwind: load tokens.css first, then this file. */
 :root, .light {
-  --cyan:#009bc1;
+  --deep-blue:#0a4d8c;
+  --yellow:#ffb500;
+  --sky:#0095d9;
+  --green:#00855f;
   --purple:#824598;
-  --yellow:#ffbb00;
-  --teal:#45c0ba;
   --ink:#0f172a;
-  --harbour-blue:#0b2a36;
   --paper:#f5efe3;
   --white:#ffffff;
   --color-page:#ffffff;
@@ -65,12 +65,12 @@
   --color-ink-soft:#6a6f7b;
   --color-line:#d9dadd;
   --color-quiet:#f5efe3;
-  --color-main:#009bc1;
-  --color-link:#0a7d99;
-  --color-link-visited:#0c4f67;
-  --color-button:#0a7d99;
+  --color-main:#0a4d8c;
+  --color-link:#0a4d8c;
+  --color-link-visited:#0c3560;
+  --color-button:#0a4d8c;
   --color-button-text:#ffffff;
-  --color-wall:#0b2a36;
+  --color-wall:#0a4d8c;
   --color-wall-head:#ffffff;
   --color-wall-text:#ffffff;
   --font-text:"Plus Jakarta Sans","Noto Sans Arabic",ui-sans-serif,system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
@@ -82,13 +82,13 @@
 }
 .dark {
   --color-ink:#ffffff;
-  --color-ink-soft:#bbc3c7;
-  --color-line:#415962;
-  --color-quiet:#1f3b46;
-  --color-page:#0b2a36;
-  --color-link:#009bc1;
-  --color-link-visited:#5fcbe0;
-  --color-button:#009bc1;
+  --color-ink-soft:#bcbec3;
+  --color-line:#444a59;
+  --color-quiet:#222a3b;
+  --color-page:#0f172a;
+  --color-link:#4cb5e4;
+  --color-link-visited:#b2dff4;
+  --color-button:#0095d9;
   --color-button-text:#0f172a;
 }
 :root, .light, .dark {
@@ -114,5 +114,5 @@
 }
 :root .bhd-base, :root .bhd-cmdk { font-family:var(--font-text); font-feature-settings:normal; }
 /* The logo: <span class="bhd-logo" role="img" aria-label="BHD Group"></span>. Never narrower than 160 px. White on dark, no box. */
-.bhd-logo { display:inline-block; flex:none; block-size:30px; aspect-ratio:6.189; background:url(https://design.bhd.om/logos/bhd-group-logo-on-light.svg?v=2) center/contain no-repeat; }
-.dark .bhd-logo { background-image:url(https://design.bhd.om/logos/bhd-group-logo-white.svg?v=2); }
+.bhd-logo { display:inline-block; flex:none; block-size:30px; aspect-ratio:358.34/57.9; background:url(https://design.bhd.om/logos/bhd-group-logo-on-light.svg?v=3) center/contain no-repeat; }
+.dark .bhd-logo { background-image:url(https://design.bhd.om/logos/bhd-group-logo-white.svg?v=3); }

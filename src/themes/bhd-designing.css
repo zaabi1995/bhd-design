@@ -1,0 +1,97 @@
+/* BHD Designing: colours and typefaces of the brand guideline. https://design.bhd.om/themes/bhd-designing.css
+ * @import "tailwindcss"; @import "https://design.bhd.om/themes/bhd-designing.css";
+ * primary #00855f */
+@theme {
+  --color-brand-50:#f2f9f7;
+  --color-brand-100:#e6f3ef;
+  --color-brand-200:#bfe0d7;
+  --color-brand-300:#8cc8b7;
+  --color-brand-400:#4caa8f;
+  --color-brand-500:#00855f;
+  --color-brand-600:#007554;
+  --color-brand-700:#006044;
+  --color-brand-800:#075447;
+  --color-brand-900:#003828;
+  --color-brand-950:#002319;
+  --color-green:#00855f;
+  --color-yellow:#ffb500;
+  --color-ink:#0f172a;
+  --color-white:#ffffff;
+  --color-page:#ffffff;
+  --color-ink-soft:#6a6f7b;
+  --color-line:#d9dadd;
+  --color-quiet:#e6f3ef;
+  --color-main:#00855f;
+  --color-link:#00855f;
+  --color-link-visited:#075447;
+  --color-button:#00855f;
+  --color-button-text:#ffffff;
+  --color-wall:#00855f;
+  --color-wall-head:#ffffff;
+  --color-wall-text:#ffffff;
+  --color-primary:#00855f; --color-primary-foreground:#ffffff;
+  --font-sans:"Plus Jakarta Sans","Noto Sans Arabic",ui-sans-serif,system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --font-sans--font-feature-settings:normal;
+  --font-head:"Plus Jakarta Sans","Noto Sans Arabic",ui-sans-serif,system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+}
+
+/* Pages without Tailwind: load tokens.css first, then this file. */
+:root, .light {
+  --green:#00855f;
+  --yellow:#ffb500;
+  --ink:#0f172a;
+  --white:#ffffff;
+  --color-page:#ffffff;
+  --color-ink:#0f172a;
+  --color-ink-soft:#6a6f7b;
+  --color-line:#d9dadd;
+  --color-quiet:#e6f3ef;
+  --color-main:#00855f;
+  --color-link:#00855f;
+  --color-link-visited:#075447;
+  --color-button:#00855f;
+  --color-button-text:#ffffff;
+  --color-wall:#00855f;
+  --color-wall-head:#ffffff;
+  --color-wall-text:#ffffff;
+  --font-text:"Plus Jakarta Sans","Noto Sans Arabic",ui-sans-serif,system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --font-head:"Plus Jakarta Sans","Noto Sans Arabic",ui-sans-serif,system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+}
+:root:lang(ar) {
+  --font-text:"Noto Sans Arabic","Plus Jakarta Sans",ui-sans-serif,system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --font-head:"Noto Sans Arabic","Plus Jakarta Sans",ui-sans-serif,system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+}
+.dark {
+  --color-ink:#ffffff;
+  --color-ink-soft:#bcbec3;
+  --color-line:#444a59;
+  --color-quiet:#222a3b;
+  --color-page:#0f172a;
+  --color-link:#ffffff;
+  --color-link-visited:#d9dadd;
+}
+:root, .light, .dark {
+  --background:var(--color-page);
+  --foreground:var(--color-ink);
+  --card:var(--color-page);
+  --card-foreground:var(--color-ink);
+  --popover:var(--color-page);
+  --popover-foreground:var(--color-ink);
+  --primary:var(--color-button);
+  --primary-foreground:var(--color-button-text);
+  --secondary:var(--color-quiet);
+  --secondary-foreground:var(--color-ink);
+  --muted:var(--color-quiet);
+  --muted-foreground:var(--color-ink-soft);
+  --accent:var(--color-quiet);
+  --accent-foreground:var(--color-ink);
+  --mono:var(--color-ink);
+  --mono-foreground:var(--color-page);
+  --border:var(--color-line);
+  --input:var(--color-line);
+  --ring:var(--color-link);
+}
+:root .bhd-base, :root .bhd-cmdk { font-family:var(--font-text); font-feature-settings:normal; }
+/* The logo: <span class="bhd-logo" role="img" aria-label="BHD Designing"></span>. Never narrower than 160 px. White on dark, no box. */
+.bhd-logo { display:inline-block; flex:none; block-size:48px; aspect-ratio:213.37/72.72; background:url(https://design.bhd.om/logos/bhd-designing-logo-on-light.svg?v=3) center/contain no-repeat; }
+.dark .bhd-logo { background-image:url(https://design.bhd.om/logos/bhd-designing-logo-white.svg?v=3); }

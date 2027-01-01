@@ -5,7 +5,7 @@ Regenerate the BHD multi-brand Tailwind hub artifacts: tw.js + themes/<brand>.cs
 The values come from the brand guideline of BHD Group, never from a live site. A site can
 still wear an old colour. The guideline is on the Drive (BHD/BHD/01-Brand/Brand-Guidelines)
 and in ~/claude/tools/brand-system; each company has its Kit folder.
-  bhd, bhd-printing, bhd-digital : read from scripts/brand/<name>.json (see scripts/brand/__init__.py)
+  bhd, bhd-printing, bhd-designing, bhd-digital : read from scripts/brand/<name>.json (see scripts/brand/__init__.py)
   every other name               : typed in the BRANDS dict below
 "p" is the colour of a button. It is primary and step 500. Scales are auto-generated from it by
 mixing toward white (50..400) and black (600..950); a brand may override with an
@@ -26,11 +26,8 @@ def mix(base,f):
     r,g,b=hx(base); t=(255,255,255) if f>=0 else (0,0,0); k=abs(f)
     return to(tuple(round(c+(tc-c)*k) for c,tc in zip((r,g,b),t)))
 
-# The steps of the old cyan. tokens.css has the same table, so a page that names one keeps its colour.
-BHD_CYAN = {50:"#e6f7fb",100:"#c2ecf4",200:"#99dfec",300:"#5fcbe0",400:"#26b4d3",500:"#009bc1",600:"#0086a8",700:"#006f8c",800:"#005a72",900:"#094a5d",950:"#04303d"}
-
 def house(name, steps, night, **more):
-    """One of our three companies: every value comes from the guideline. night = what changes on a dark page."""
+    """One of our four companies: every value comes from the guideline. night = what changes on a dark page."""
     b = brand.load(name); role = b["role"]; hues = {k:v["value"] for k,v in b["hues"].items()}
     white = "#ffffff"; ground = night["page"]
     faces = lambda part, langs: stack(",".join('"%s"'%f for f in dict.fromkeys(b["font"][l][part] for l in langs)))
@@ -42,12 +39,13 @@ def house(name, steps, night, **more):
 
 # primary 500 + font (+ fontUrl only if the family is on fonts.bhd.om). No fontUrl => named only, inherits if absent.
 BRANDS = {
-  # Step 400 is the cyan of the Group, 500 the button, 800 a visited link, 950 harbour blue.
-  "bhd":         house("bhd", {50:"#e6f7fb",100:"#c2ecf4",200:"#99dfec",300:"#5fcbe0",400:"#009bc1",600:"#0b6e88",700:"#0b5e78",800:"#0c4f67",900:"#0c3d4f",950:"#0b2a36"},
-                       {"page":"#0b2a36","link":"#009bc1","link-visited":"#5fcbe0","button":"#009bc1","button-text":"#0f172a"}, alias=BHD_CYAN),
-  # Step 600 and darker are for words on white. Step 500 carries black words.
-  "bhd-printing":house("bhd-printing", {600:"#007ea4",800:"#0d5269"},
-                       {"page":"#1c1d21","link":"#0099c8","link-visited":"#5abcda"}),
+  # Each company has one colour (Ali, 1 Jan 2027). bhd-50..950 are the same steps as brand-50..950.
+  # A dark page is ink, so the deep blue and the purple stay on walls; the links there are light sky or white.
+  "bhd":         house("bhd", {800:"#0c3560"}, {"page":"#0f172a","link":"#4cb5e4","link-visited":"#b2dff4","button":"#0095d9","button-text":"#0f172a"}, alias=True),
+  # Step 400 is the sky of the wall. Step 500 and darker are for words on white, and for a button with white words.
+  "bhd-printing":house("bhd-printing", {400:"#0095d9",800:"#0d4e6d"},
+                       {"page":"#1c1d21","link":"#4cb5e4","link-visited":"#b2dff4","button":"#0095d9","button-text":"#1c1d21"}),
+  "bhd-designing":house("bhd-designing", {800:"#075447"}, {"page":"#0f172a","link":"#ffffff","link-visited":"#d9dadd"}),
   # The guideline has no light purple, so a link on a dark page is white.
   "bhd-digital": house("bhd-digital", {800:"#4e3066"}, {"page":"#0f172a","link":"#ffffff","link-visited":"#d9dadd"}),
   "cupsbyaa":    {"p":"#E55E99","font":stack("Inter"),"fontUrl":fu("Inter"),
@@ -106,8 +104,8 @@ def plain(b):
         ":root, .light, .dark {"]+["  --%s:var(--color-%s);"%kv for kv in PLAIN]+["}",
         ":root .bhd-base, :root .bhd-cmdk { font-family:var(--font-text); font-feature-settings:%s; }"%b["letters"],
         '/* The logo: <span class="bhd-logo" role="img" aria-label="%s"></span>. Never narrower than 160 px. White on dark, no box. */'%b["title"].replace("&","&amp;"),
-        ".bhd-logo { display:inline-block; flex:none; block-size:30px; aspect-ratio:%s; background:url(https://design.bhd.om/logos/%s-logo-on-light.svg) center/contain no-repeat; }"%(aspect(b["logo"]),b["logo"]),
-        ".dark .bhd-logo { background-image:url(https://design.bhd.om/logos/%s-logo-white.svg); }"%b["logo"]]
+        ".bhd-logo { display:inline-block; flex:none; block-size:%dpx; aspect-ratio:%s; background:url(https://design.bhd.om/logos/%s-logo-on-light.svg?v=3) center/contain no-repeat; }"%(30 if b["logo"]=="bhd-group" else 48,aspect(b["logo"]),b["logo"]),
+        ".dark .bhd-logo { background-image:url(https://design.bhd.om/logos/%s-logo-white.svg?v=3); }"%b["logo"]]
 
 def main(outdir):
     os.makedirs(os.path.join(outdir,"themes"), exist_ok=True)
@@ -115,8 +113,9 @@ def main(outdir):
     for name,b in BRANDS.items():
         sc=scale_for(b); js[name]={"primary":b["p"],"scale":sc}
         colors={**b.get("hues",{}),**b.get("role",{})}
-        for k in ("on","font","head","fontUrl","letters","alias"):
+        for k in ("on","font","head","fontUrl","letters"):
             if k in b: js[name][k]=b[k]
+        if "alias" in b: js[name]["alias"]=sc
         if colors: js[name]["colors"]=colors
         L=["/* %s brand theme — https://design.bhd.om/themes/%s.css"%(name,name),
            ' * @import "tailwindcss"; @import "https://design.bhd.om/themes/%s.css";'%name,
@@ -124,7 +123,7 @@ def main(outdir):
         if "title" in b: L[0]="/* %s: colours and typefaces of the brand guideline. https://design.bhd.om/themes/%s.css"%(b["title"],name)
         for k in sorted(sc):
             L.append("  --color-brand-%d:%s;"%(k,sc[k]))
-            if "alias" in b: L.append("  --color-bhd-%d:%s;"%(k,b["alias"][k]))   # bhd back-compat alias
+            if "alias" in b: L.append("  --color-bhd-%d:%s;"%(k,sc[k]))   # bhd back-compat alias
         for kv in colors.items(): L.append("  --color-%s:%s;"%kv)
         L.append("  --color-primary:%s; --color-primary-foreground:%s;"%(b["p"],b.get("on","#ffffff")))
         if "font" in b: L.append("  --font-sans:%s;"%b["font"])
@@ -154,9 +153,9 @@ TWJS=r'''/*!
  * BHD-Group Tailwind drop-in  -  https://design.bhd.om/tw.js
  * One tag = Tailwind v4 + a brand theme. Pick the brand with data-brand:
  *   <script src="https://design.bhd.om/tw.js" data-brand="cupsbyaa"></script>   (default bhd)
- * bhd = BHD Group, bhd-printing = BHD Printing & Designing, bhd-digital = BHD Digital & Technology.
+ * bhd = BHD Group, bhd-printing = BHD Printing & Designing, bhd-designing = BHD Designing, bhd-digital = BHD Digital & Technology.
  * Exposes per brand: bg-primary/text-primary/ring-primary, bg-brand-50..950, font-sans (bhd also bg-bhd-*).
- * These three also have font-head and the colours by name: bg-wall text-wall-head, text-link, border-line, bg-quiet.
+ * These four also have font-head and the colours by name: bg-wall text-wall-head, text-link, border-line, bg-quiet.
  * PROTOTYPES/internal only (runtime compile). Production: build with themes/<brand>.css.
  */
 (function () {

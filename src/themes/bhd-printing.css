@@ -1,37 +1,37 @@
 /* BHD Printing & Designing: colours and typefaces of the brand guideline. https://design.bhd.om/themes/bhd-printing.css
  * @import "tailwindcss"; @import "https://design.bhd.om/themes/bhd-printing.css";
- * primary #0099c8 */
+ * primary #0076ab */
 @theme {
-  --color-brand-50:#f2fafc;
-  --color-brand-100:#e6f5fa;
-  --color-brand-200:#bfe6f1;
-  --color-brand-300:#8cd1e6;
-  --color-brand-400:#4cb8d8;
-  --color-brand-500:#0099c8;
-  --color-brand-600:#007ea4;
-  --color-brand-700:#006e90;
-  --color-brand-800:#0d5269;
-  --color-brand-900:#004054;
-  --color-brand-950:#002834;
-  --color-cyan:#0099c8;
+  --color-brand-50:#f2f8fb;
+  --color-brand-100:#e6f1f7;
+  --color-brand-200:#bfddea;
+  --color-brand-300:#8cc1d9;
+  --color-brand-400:#0095d9;
+  --color-brand-500:#0076ab;
+  --color-brand-600:#006896;
+  --color-brand-700:#00557b;
+  --color-brand-800:#0d4e6d;
+  --color-brand-900:#003248;
+  --color-brand-950:#001f2c;
+  --color-sky:#0095d9;
   --color-magenta:#d0106f;
-  --color-yellow:#ffd400;
+  --color-yellow:#ffb500;
   --color-black:#1c1d21;
   --color-white:#ffffff;
   --color-page:#ffffff;
   --color-ink:#1c1d21;
   --color-ink-soft:#55565b;
   --color-line:#dbdbdb;
-  --color-quiet:#e6f5fa;
-  --color-main:#0099c8;
-  --color-link:#007ea4;
-  --color-link-visited:#0d5269;
-  --color-button:#0099c8;
-  --color-button-text:#1c1d21;
-  --color-wall:#0099c8;
+  --color-quiet:#e6f4fb;
+  --color-main:#0095d9;
+  --color-link:#0076ab;
+  --color-link-visited:#0d4e6d;
+  --color-button:#0076ab;
+  --color-button-text:#ffffff;
+  --color-wall:#0095d9;
   --color-wall-head:#ffffff;
   --color-wall-text:#1c1d21;
-  --color-primary:#0099c8; --color-primary-foreground:#1c1d21;
+  --color-primary:#0076ab; --color-primary-foreground:#ffffff;
   --font-sans:"CodecPro","Hagrid Text Arabic",ui-sans-serif,system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
   --font-sans--font-feature-settings:"ss03";
   --font-head:"Hagrid Arabic",ui-sans-serif,system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
@@ -39,22 +39,22 @@
 
 /* Pages without Tailwind: load tokens.css first, then this file. */
 :root, .light {
-  --cyan:#0099c8;
+  --sky:#0095d9;
   --magenta:#d0106f;
-  --yellow:#ffd400;
+  --yellow:#ffb500;
   --black:#1c1d21;
   --white:#ffffff;
   --color-page:#ffffff;
   --color-ink:#1c1d21;
   --color-ink-soft:#55565b;
   --color-line:#dbdbdb;
-  --color-quiet:#e6f5fa;
-  --color-main:#0099c8;
-  --color-link:#007ea4;
-  --color-link-visited:#0d5269;
-  --color-button:#0099c8;
-  --color-button-text:#1c1d21;
-  --color-wall:#0099c8;
+  --color-quiet:#e6f4fb;
+  --color-main:#0095d9;
+  --color-link:#0076ab;
+  --color-link-visited:#0d4e6d;
+  --color-button:#0076ab;
+  --color-button-text:#ffffff;
+  --color-wall:#0095d9;
   --color-wall-head:#ffffff;
   --color-wall-text:#1c1d21;
   --font-text:"CodecPro","Hagrid Text Arabic",ui-sans-serif,system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
@@ -70,8 +70,10 @@
   --color-line:#4e4f52;
   --color-quiet:#2e2f33;
   --color-page:#1c1d21;
-  --color-link:#0099c8;
-  --color-link-visited:#5abcda;
+  --color-link:#4cb5e4;
+  --color-link-visited:#b2dff4;
+  --color-button:#0095d9;
+  --color-button-text:#1c1d21;
 }
 :root, .light, .dark {
   --background:var(--color-page);
@@ -96,5 +98,5 @@
 }
 :root .bhd-base, :root .bhd-cmdk { font-family:var(--font-text); font-feature-settings:"ss03"; }
 /* The logo: <span class="bhd-logo" role="img" aria-label="BHD Printing &amp; Designing"></span>. Never narrower than 160 px. White on dark, no box. */
-.bhd-logo { display:inline-block; flex:none; block-size:30px; aspect-ratio:3.037; background:url(https://design.bhd.om/logos/bhd-printing-logo-on-light.svg?v=2) center/contain no-repeat; }
-.dark .bhd-logo { background-image:url(https://design.bhd.om/logos/bhd-printing-logo-white.svg?v=2); }
+.bhd-logo { display:inline-block; flex:none; block-size:48px; aspect-ratio:186.7/72.72; background:url(https://design.bhd.om/logos/bhd-printing-logo-on-light.svg?v=3) center/contain no-repeat; }
+.dark .bhd-logo { background-image:url(https://design.bhd.om/logos/bhd-printing-logo-white.svg?v=3); }

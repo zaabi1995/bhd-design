@@ -9,12 +9,12 @@ function mount(trigger) {
   shadow.innerHTML = `<style>
     :host{font-size:16px;letter-spacing:normal;text-transform:none}
     *{box-sizing:border-box}
-    dialog{--ink:#0f172a;--soft:#6a6f7b;--wash:#f5efe3;--accent:#0a7d99;--paper:#fff;
+    dialog{--ink:#0f172a;--soft:#6a6f7b;--wash:#f5efe3;--accent:#0a4d8c;--paper:#fff;
       color-scheme:light;background:var(--paper);color:var(--ink);border:0;border-radius:24px;
       padding:0;width:min(calc(100vw - 24px),560px);height:min(82vh,690px);max-height:85dvh;
-      font:inherit;line-height:1.45;box-shadow:0 22px 88px #0b2a3644;text-align:start}
+      font:inherit;line-height:1.45;box-shadow:0 22px 88px #0a4d8c33;text-align:start}
     dialog[open]{display:flex;flex-direction:column}
-    dialog::backdrop{background:#0b2a365c;backdrop-filter:blur(6px)}
+    dialog::backdrop{background:#0f172a5c;backdrop-filter:blur(6px)}
     header,label,a{display:flex;align-items:center;gap:12px}
     header{padding:16px 18px 12px 22px;justify-content:space-between}
     h2{font-size:20px;margin:0;line-height:1.5;font-weight:700}
@@ -31,9 +31,9 @@ function mount(trigger) {
     a:hover,a:focus-visible{background:var(--wash)}
     a:hover small,a:focus-visible small{color:inherit}
     button:hover{color:var(--accent)}
-    i{border-radius:14px;color:#0f172a;background:#009bc1}
+    i{border-radius:14px;color:#0f172a;background:#0095d9}
     a:nth-child(3n+2) i{color:#fff;background:#824598}
-    a:nth-child(3n) i{background:#ffbb00}
+    a:nth-child(3n) i{background:#ffb500}
     a>svg{margin-inline-start:auto;color:var(--soft);width:16px}
     [dir=rtl] a>svg{transform:scaleX(-1)}
     a:focus-visible,label:focus-within,button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
@@ -42,7 +42,7 @@ function mount(trigger) {
     small{font-size:14px;margin-top:2px;color:var(--soft)}
     @media(max-width:480px){header{padding:12px 16px}h2{font-size:18px}label{margin:0 16px}a{padding:12px 8px;gap:10px}}
     @media(prefers-color-scheme:dark){
-      dialog{color-scheme:dark;--ink:#fff;--soft:#bbc3c7;--wash:#1f3b46;--accent:#009bc1;--paper:#0b2a36}
+      dialog{color-scheme:dark;--ink:#fff;--soft:#bbc3c7;--wash:#222a3b;--accent:#4cb5e4;--paper:#0f172a}
     }
     @media(forced-colors:active){label{border:1px solid}}
   </style><dialog aria-labelledby="title"><header><h2 id="title"></h2><button type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></header>

@@ -6,15 +6,15 @@
       "$value": "#824598",
       "$description": "the main colour"
     },
-    "cyan": {
-      "$type": "color",
-      "$value": "#009bc1",
-      "$description": "the mark"
-    },
     "yellow": {
       "$type": "color",
-      "$value": "#ffbb00",
-      "$description": "the mark"
+      "$value": "#ffb500",
+      "$description": "the logo"
+    },
+    "sky": {
+      "$type": "color",
+      "$value": "#0095d9",
+      "$description": "small parts"
     },
     "ink": {
       "$type": "color",
@@ -176,7 +176,7 @@
         [
           "Yellow",
           "Ink",
-          10.5
+          10.0
         ],
         [
           "Purple",
@@ -184,21 +184,21 @@
           6.4
         ],
         [
-          "Cyan",
+          "Sky",
           "Ink",
-          5.4
+          5.3
         ]
       ],
       "large": [
         [
           "Purple",
           "Yellow",
-          3.7
+          3.6
         ],
         [
-          "Cyan",
+          "Sky",
           "White",
-          3.2
+          3.3
         ]
       ]
     }

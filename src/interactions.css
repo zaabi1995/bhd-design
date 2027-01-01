@@ -79,8 +79,8 @@
 }
 .bhd-dropzone[data-bhd-dragging="true"],
 .bhd-dropzone:focus-within {
-  border-color: var(--primary, #009bc1);
-  background: color-mix(in srgb, var(--primary, #009bc1) 8%, transparent);
+  border-color: var(--primary, #0a4d8c);
+  background: color-mix(in srgb, var(--primary, #0a4d8c) 8%, transparent);
   transform: scale(1.01);
 }
 .bhd-dropzone[data-bhd-accepted="true"] {
@@ -147,9 +147,9 @@
   cursor: pointer;
 }
 .bhd-model-selector label:has(input:checked) {
-  border-color: var(--primary, #009bc1);
-  background: color-mix(in srgb, var(--primary, #009bc1) 8%, transparent);
-  box-shadow: 0 0 0 2px color-mix(in srgb, var(--primary, #009bc1) 20%, transparent);
+  border-color: var(--primary, #0a4d8c);
+  background: color-mix(in srgb, var(--primary, #0a4d8c) 8%, transparent);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--primary, #0a4d8c) 20%, transparent);
 }
 
 .bhd-signature path {

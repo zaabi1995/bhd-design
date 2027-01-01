@@ -1,4 +1,4 @@
-"""The values of BHD Group, BHD Printing & Designing and BHD Digital & Technology.
+"""The values of BHD Group, BHD Printing & Designing, BHD Designing and BHD Digital & Technology.
 
 build_hub.py and build_tokens_json.py read them here. Each <name>.json is an exact copy of the
 web file in the Kit of the brand guideline. Never type a value into it. To take new values:
@@ -6,6 +6,7 @@ web file in the Kit of the brand guideline. Never type a value into it. To take 
     K="$HOME/claude/outputs/bhd-group-brand/Kit"
     cp "$K/BHD Group/Web/tokens.json" scripts/brand/bhd.json
     cp "$K/BHD Printing & Designing/Web/tokens.json" scripts/brand/bhd-printing.json
+    cp "$K/BHD Designing/Web/tokens.json" scripts/brand/bhd-designing.json
     cp "$K/BHD Digital & Technology/Web/tokens.json" scripts/brand/bhd-digital.json
     npm run build:hub && npm run build:tokens
 """
@@ -15,6 +16,7 @@ from pathlib import Path
 NAMES = {
     "bhd": "BHD Group",
     "bhd-printing": "BHD Printing & Designing",
+    "bhd-designing": "BHD Designing",
     "bhd-digital": "BHD Digital & Technology",
 }
 
